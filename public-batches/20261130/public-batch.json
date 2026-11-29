@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261130-0715",
+  "generated_at_bjt": "2026-11-30T06:52:11+08:00",
+  "target_publish_at_bjt": "2026-11-30T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261130-001",
+      "title": "泰国称美国拟议18%产能过剩301税率尚未生效，将争取扩大豁免",
+      "excerpt": "泰国称美国拟议18%产能过剩301税率尚未生效，将争取扩大豁免",
+      "content_html": "<p>泰国政府公共关系部11月27日转述商务部说明，美国贸易代表办公室（USTR）在结构性产能过剩Section 301调查中，对泰国商品提出最高18%的拟议税率，但该税率尚未最终确定，也未发生法律效力；最终决定作出前，受措施影响的泰国商品继续适用现行12.5%税率。泰方表示将继续谈判以争取更低税率，并推动美泰《对等贸易协定》（ART）签署，同时拟争取在现有2,121项豁免商品基础上再增加约15个产品类别。USTR将于2027年1月5日前接收书面意见，并自1月25日起举行听证。</p><p>背景补充：USTR于11月25日对14个经济体作出结构性产能过剩Section 301认定并提出国别关税方案。泰国方案为对多数或全部商品考虑征收最高18%的关税，扣除既有Section 301关税并设置部分产品豁免；措施仍处征求意见阶段。</p><p>信息来源：</p><p>原始来源：泰国政府公共关系部（PRD）<br>https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/564670</p><p>补充来源：美国贸易代表办公室（USTR）<br>https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural</p>",
+      "source_name": "泰国政府公共关系部（PRD）",
+      "source_url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/564670",
+      "source_published_date": "2026-11-27",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-structural-overcapacity-301-2026",
+        "title": "美国产能过剩Section 301调查及拟议关税行动",
+        "date": "2026-03-11",
+        "latest_progress": "泰国政府公共关系部11月27日转述商务部说明，美国贸易代表办公室（USTR）在结构性产能过剩Section 301调查中，对泰国商品提出最高18%的拟议税率，但该税率尚未最终确定，也未发生法律效力；最终决定作出前，受措施影响的泰国商品继续适用现行12.5%税率。泰方表示将继续谈判以争取更低税率，并推动美泰《对等贸易协定》（ART）签署，同时拟争取在现有2,121项豁免商品基础上再增加约15个产品类别。USTR将于2027年1月5日前接收书面意见，并自1月25日起举行听证。背景补充：USTR于11月25日对14个经济体作出结构性产能过剩Section 301认定并提出国别关税方案。泰国方案为对多数或全部商品考虑征收最高18%的关税，扣除既有Section 301关税并设置部分产品豁免；措施仍处征求意见阶段。",
+        "status": "in_progress",
+        "countries": ["泰国", "美国"],
+        "entities": ["泰国商务部", "泰国政府公共关系部", "美国贸易代表办公室"],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "国别回应/拟议税率征求意见/ART谈判推进",
+        "国家/地区": "泰国/美国",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/Section 301/国别回应"
+      }
+    }
+  ]
+}
