@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261203-0715",
+  "generated_at_bjt": "2026-12-03T06:53:00+08:00",
+  "target_publish_at_bjt": "2026-12-03T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261203-001",
+      "title": "欧盟就CBAM扩围达成临时政治协议，417项下游商品拟自2028年纳入",
+      "excerpt": "欧盟理事会与欧洲议会就CBAM扩围达成临时政治协议，拟自2028年起纳入417项钢铝密集型下游商品，仍待正式通过。",
+      "content_html": "<p>欧盟理事会与欧洲议会12月1日就强化碳边境调节机制（CBAM）达成临时政治协议，拟自2028年1月1日起将417项钢铁和铝密集型下游商品纳入范围，并强化反规避、资源重新配置和远程销售规则。欧盟委员会称，纳入范围的年度进口额预计由约1110亿欧元增至2650亿欧元。协议还设置在严重且不可预见情形下造成欧盟内部市场重大损害时的临时豁免程序。完整法律文本及产品清单须待技术定稿后公布，仍需理事会和欧洲议会正式通过；具体家电及零部件税号须以最终清单为准。</p><p>信息来源：</p><p>原始来源：欧盟理事会<br>https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/</p><p>补充来源：欧盟委员会<br>https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf</p>",
+      "source_name": "欧盟理事会",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "source_published_date": "2026-12-01",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-cbam-expansion-2026",
+        "title": "欧盟CBAM扩围与紧急刹车条款调整",
+        "date": "2026-09-15",
+        "latest_progress": "欧盟理事会与欧洲议会12月1日就强化碳边境调节机制（CBAM）达成临时政治协议，拟自2028年1月1日起将417项钢铁和铝密集型下游商品纳入范围，并强化反规避、资源重新配置和远程销售规则。欧盟委员会称，纳入范围的年度进口额预计由约1110亿欧元增至2650亿欧元。协议还设置在严重且不可预见情形下造成欧盟内部市场重大损害时的临时豁免程序。完整法律文本及产品清单须待技术定稿后公布，仍需理事会和欧洲议会正式通过；具体家电及零部件税号须以最终清单为准。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "全球"
+        ],
+        "entities": [
+          "欧盟理事会",
+          "欧洲议会",
+          "欧盟委员会"
+        ],
+        "category": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261203-002",
+      "title": "中国商务部就欧盟CBAM及扩围影响公开征求意见，截止12月31日",
+      "excerpt": "中国商务部就欧盟CBAM及扩围对中国贸易的影响公开征求意见，提交期为12月1日至31日。",
+      "content_html": "<p>中国商务部12月1日发布2026年第66号公告，就欧盟碳边境调节机制（CBAM）及其扩大适用范围提案对中国贸易的影响公开征求意见，意见提交期为12月1日至31日。征集内容包括相关措施对中国企业进入欧盟市场、竞争力、成本、销售、就业和直接或间接出口的影响，是否构成歧视性待遇，以及企业遇到的问题和可采取的补救措施建议。该公告属于中国主管部门对欧盟CBAM扩围影响的正式信息征集，不等同于已启动贸易救济调查或已采取反制措施。</p><p>信息来源：</p><p>原始来源：中华人民共和国商务部<br>https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_e35f2f6053f043f8bdad5921d518cb3d.html</p><p>补充来源：欧盟理事会<br>https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/</p>",
+      "source_name": "中华人民共和国商务部",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_e35f2f6053f043f8bdad5921d518cb3d.html",
+      "source_published_date": "2026-12-01",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-cbam-expansion-2026",
+        "title": "欧盟CBAM扩围与紧急刹车条款调整",
+        "date": "2026-09-15",
+        "latest_progress": "中国商务部12月1日发布2026年第66号公告，就欧盟碳边境调节机制（CBAM）及其扩大适用范围提案对中国贸易的影响公开征求意见，意见提交期为12月1日至31日。征集内容包括相关措施对中国企业进入欧盟市场、竞争力、成本、销售、就业和直接或间接出口的影响，是否构成歧视性待遇，以及企业遇到的问题和可采取的补救措施建议。该公告属于中国主管部门对欧盟CBAM扩围影响的正式信息征集，不等同于已启动贸易救济调查或已采取反制措施。",
+        "status": "in_progress",
+        "countries": [
+          "中国",
+          "欧盟"
+        ],
+        "entities": [
+          "中华人民共和国商务部",
+          "欧盟理事会",
+          "欧洲议会",
+          "欧盟委员会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "公开征求意见/截止12月31日",
+        "国家/地区": "中国/欧盟",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/CBAM/贸易影响征询/对欧贸易"
+      }
+    },
+    {
+      "public_id": "gai-20261203-003",
+      "title": "欧洲热泵协会等71家机构向欧盟提交社会融资倡议，建议以社会气候基金扩大热泵普及",
+      "excerpt": "欧洲热泵协会等71家机构向欧盟提交联合声明，建议以社会气候基金、ETS2资金及公私融资降低热泵采用门槛。",
+      "content_html": "<p>欧洲热泵协会（EHPA）12月2日宣布，71家行业组织和企业已签署关于热泵社会融资的联合声明，并向欧盟气候、净零与清洁增长委员Wopke Hoekstra提交。声明建议结合欧盟社会气候基金、ETS2（欧盟第二套排放交易体系）相关资金、公共支持和私人融资，为低收入及脆弱家庭提供可负担的热泵付款、安装、维护和服务方案，同时形成更稳定的需求以支持欧洲制造、零部件、安装和技能培训。该文件是行业联合倡议，提出继续与欧盟机构、成员国、金融机构和社会伙伴讨论共同原则及国家试点，尚未形成欧盟正式政策。</p><p>信息来源：</p><p>原始来源：欧洲热泵协会（EHPA）<br>https://ehpa.org/news-and-resources/press-releases/heat-pump-sector-presents-eu-commissioner-with-joint-declaration-on-social-financing/</p><p>补充来源：欧盟委员会<br>https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en</p>",
+      "source_name": "欧洲热泵协会（EHPA）",
+      "source_url": "https://ehpa.org/news-and-resources/press-releases/heat-pump-sector-presents-eu-commissioner-with-joint-declaration-on-social-financing/",
+      "source_published_date": "2026-12-02",
+      "event_action": "none"
+    },
+    {
+      "public_id": "gai-20261203-004",
+      "title": "德国HVACR集团Bluu Unit签约收购波兰Proeko，拟以其为波兰业务平台",
+      "excerpt": "德国HVACR集团Bluu Unit签约收购波兰Proeko，拟以其为波兰业务平台",
+      "content_html": "<p>德国制冷、空调及通风企业集团Bluu Unit 11月24日宣布，已签署收购波兰Proeko Zarządzamy Energią的协议。Proeko位于Poznań（波兹南，波兰中西部城市），成立于1997年，约有60名员工，面向食品零售、物流和工业客户提供通风、空调、热泵、热回收和楼宇自动化服务。其自研模块可利用制冷系统余热供暖，OZAQO楼宇管理系统已在超过1,000个场所运行。Bluu Unit计划以Proeko为波兰业务平台。交易仍需波兰竞争与消费者保护办公室（UOKiK）批准，预计2027年第一季度完成。</p><p>背景补充：Bluu Unit是德国投资机构Triton支持的欧洲HVACR企业集团，已通过收购进入英国、爱尔兰、匈牙利等市场。本次交易将新增波兰本地工程、服务与楼宇自动化能力。</p><p>信息来源：</p><p>原始来源：Bluu Unit<br>https://bluu-unit.de/news/proeko/</p><p>补充来源：波兰竞争与消费者保护办公室（UOKiK）<br>https://uokik.gov.pl/bip/brenyfortby-investments-sp-z-oo</p>",
+      "source_name": "Bluu Unit",
+      "source_url": "https://bluu-unit.de/news/proeko/",
+      "source_published_date": "2026-11-24",
+      "event_action": "create",
+      "event": {
+        "event_key": "bluu-unit-proeko-acquisition-2026",
+        "title": "Bluu Unit收购波兰Proeko并拓展中东欧HVACR服务网络",
+        "date": "2026-11-24",
+        "latest_progress": "德国制冷、空调及通风企业集团Bluu Unit 11月24日宣布，已签署收购波兰Proeko Zarządzamy Energią的协议。Proeko位于Poznań（波兹南，波兰中西部城市），成立于1997年，约有60名员工，面向食品零售、物流和工业客户提供通风、空调、热泵、热回收和楼宇自动化服务。其自研模块可利用制冷系统余热供暖，OZAQO楼宇管理系统已在超过1,000个场所运行。Bluu Unit计划以Proeko为波兰业务平台。交易仍需波兰竞争与消费者保护办公室（UOKiK）批准，预计2027年第一季度完成。背景补充：Bluu Unit是德国投资机构Triton支持的欧洲HVACR企业集团，已通过收购进入英国、爱尔兰、匈牙利等市场。本次交易将新增波兰本地工程、服务与楼宇自动化能力。",
+        "status": "announced",
+        "countries": [
+          "德国",
+          "波兰"
+        ],
+        "entities": [
+          "Bluu Unit",
+          "Proeko",
+          "波兰竞争与消费者保护办公室",
+          "Triton"
+        ],
+        "category": "投资与合作"
+      },
+      "news_labels": {
+        "事件阶段": "签约收购/反垄断审查中/预计2027年一季度交割",
+        "国家/地区": "德国/波兰/欧洲",
+        "新闻标注": "今日新增/新事件",
+        "影响程度": "中高",
+        "事件分类": "投资与合作/跨境并购/HVACR服务/波兰市场"
+      }
+    },
+    {
+      "public_id": "gai-20261203-005",
+      "title": "欧洲家电协会APPLiA要求欧盟2027年制定家电行动计划，称欧洲产量占比降至71%",
+      "excerpt": "欧洲家电协会APPLiA要求欧盟2027年制定家电行动计划，称欧洲产量占比降至71%",
+      "content_html": "<p>欧洲家电协会APPLiA 11月18日发布专项主张，在12月3日欧盟竞争力理事会前，要求欧盟委员会、成员国和产业界共同承诺于2027年制定《家电行动计划》。APPLiA称，过去十年欧洲消费者购买的家电中，本地制造占比由80%以上降至71%，过去五年家电制造岗位减少超过2万个；行业仍支持近100万个岗位，每年向欧洲供应商采购超过440亿欧元。协会提出评估贸易、气候和产业政策对下游制造的累计成本，补齐碳边境调节机制（CBAM）的下游覆盖缺口，强化海关、线上销售、欧盟责任主体和废弃电气电子设备（WEEE）注册执法，并通过能源、融资和研发支持促进工厂现代化。</p><p>背景补充：法国、德国、意大利、波兰、斯洛伐克和西班牙已于9月推动欧盟建立家电专项行动计划。本次APPLiA文件把此前成员国倡议细化为2027年行动清单，但尚非欧盟正式政策。</p><p>信息来源：</p><p>原始来源：APPLiA Europe<br>https://www.applia-europe.eu/news/a-european-action-plan-for-household-appliances</p><p>补充来源：意大利企业与制造部（MIMIT）<br>https://www.mimit.gov.it/it/notizie-stampa/ue-urso-il-settore-degli-elettrodomestici-entra-nellagenda-delle-riforme</p>",
+      "source_name": "APPLiA Europe",
+      "source_url": "https://www.applia-europe.eu/news/a-european-action-plan-for-household-appliances",
+      "source_published_date": "2026-11-18",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-household-appliances-action-plan-2026",
+        "title": "欧盟家电产业专项行动计划倡议",
+        "date": "2026-09-24",
+        "latest_progress": "欧洲家电协会APPLiA 11月18日发布专项主张，在12月3日欧盟竞争力理事会前，要求欧盟委员会、成员国和产业界共同承诺于2027年制定《家电行动计划》。APPLiA称，过去十年欧洲消费者购买的家电中，本地制造占比由80%以上降至71%，过去五年家电制造岗位减少超过2万个；行业仍支持近100万个岗位，每年向欧洲供应商采购超过440亿欧元。协会提出评估贸易、气候和产业政策对下游制造的累计成本，补齐碳边境调节机制（CBAM）的下游覆盖缺口，强化海关、线上销售、欧盟责任主体和废弃电气电子设备（WEEE）注册执法，并通过能源、融资和研发支持促进工厂现代化。背景补充：法国、德国、意大利、波兰、斯洛伐克和西班牙已于9月推动欧盟建立家电专项行动计划。本次APPLiA文件把此前成员国倡议细化为2027年行动清单，但尚非欧盟正式政策。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "法国",
+          "德国",
+          "意大利",
+          "波兰",
+          "斯洛伐克",
+          "西班牙"
+        ],
+        "entities": [
+          "APPLiA Europe",
+          "欧盟委员会",
+          "欧盟成员国"
+        ],
+        "category": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261203-006",
+      "title": "世界海关组织DEMETER XII行动查扣102吨受控ODS和HFC制冷剂",
+      "excerpt": "世界海关组织DEMETER XII行动查扣102吨受控ODS和HFC制冷剂",
+      "content_html": "<p>世界海关组织（WCO）11月26日宣布结束DEMETER XII全球联合执法行动，114个成员海关和8个国际伙伴参与。行动共记录575起查扣，同比上一轮增加40.6%；其中包括102吨《蒙特利尔议定书》管制的消耗臭氧层物质（ODS）和氢氟碳化物（HFC），以及51.4吨、266件含有或依赖受控物质的设备。WCO称行动通过海关风险研判、跨机构情报共享和现场执法打击非法废物及受控物质贸易。</p><p>背景补充：ODS和HFC广泛涉及制冷、空调及热泵供应链。该行动反映多国海关对受控制冷剂和相关设备跨境流动的联合执法持续加强，但WCO未按国家和制冷剂品种披露102吨的详细构成。</p><p>信息来源：</p><p>原始来源：世界海关组织（WCO）<br>https://www.wcoomd.org/en/media/newsroom/2026/november/wcos-operation-demeter-xii-waste-trafficking-is-growing-but-so-is-the-customs-crackdown.aspx</p>",
+      "source_name": "世界海关组织（WCO）",
+      "source_url": "https://www.wcoomd.org/en/media/newsroom/2026/november/wcos-operation-demeter-xii-waste-trafficking-is-growing-but-so-is-the-customs-crackdown.aspx",
+      "source_published_date": "2026-11-26",
+      "event_action": "create",
+      "event": {
+        "event_key": "wco-demeter-xii-refrigerant-enforcement-2026",
+        "title": "世界海关组织DEMETER XII制冷剂与环保执法行动",
+        "date": "2026-11-26",
+        "latest_progress": "世界海关组织（WCO）11月26日宣布结束DEMETER XII全球联合执法行动，114个成员海关和8个国际伙伴参与。行动共记录575起查扣，同比上一轮增加40.6%；其中包括102吨《蒙特利尔议定书》管制的消耗臭氧层物质（ODS）和氢氟碳化物（HFC），以及51.4吨、266件含有或依赖受控物质的设备。WCO称行动通过海关风险研判、跨机构情报共享和现场执法打击非法废物及受控物质贸易。背景补充：ODS和HFC广泛涉及制冷、空调及热泵供应链。该行动反映多国海关对受控制冷剂和相关设备跨境流动的联合执法持续加强，但WCO未按国家和制冷剂品种披露102吨的详细构成。",
+        "status": "implemented",
+        "countries": [
+          "全球"
+        ],
+        "entities": [
+          "世界海关组织",
+          "参与海关",
+          "国际伙伴组织"
+        ],
+        "category": "监管与供应链"
+      },
+      "news_labels": {
+        "事件阶段": "全球联合执法行动结束/查扣结果公布",
+        "国家/地区": "全球",
+        "新闻标注": "今日新增/新事件",
+        "影响程度": "高",
+        "事件分类": "监管与供应链/海关执法/制冷剂/蒙特利尔议定书"
+      }
+    },
+    {
+      "public_id": "gai-20261203-007",
+      "title": "三星将生活家电与HVAC拆分为两支业务团队，强化家电盈利与商用空调增长",
+      "excerpt": "三星将生活家电与HVAC拆分为两支业务团队，强化家电盈利与商用空调增长",
+      "content_html": "<p>三星电子11月26日完成组织调整，将原Digital Appliances（数字家电）事业部重组为Home Appliance（HA，生活家电）业务团队和HVAC（供暖、通风与空调）业务团队。HA团队负责冰箱、洗衣机等传统家电，HVAC团队单独运营，目标是改善生活家电盈利，同时加强包括商用空调在内的气候业务。多家韩国媒体将该调整与三星收购FläktGroup后扩大商用HVAC布局联系起来；三星本次未披露新增投资、产能或裁员规模。</p><p>背景补充：该调整属于组织和经营架构变化，不等同于工厂或产能变动；截至本次核验，未找到三星新闻中心的独立正式公告。</p><p>信息来源：</p><p>原始来源：韩国联合通讯社（Yonhap）<br>https://www.yna.co.kr/view/AKR20261126159700003</p><p>补充来源：ChosunBiz<br>https://biz.chosun.com/en/en-it/2026/11/26/JRMY7LEYRRG5NFBMZ7CNIOZKUA/</p>",
+      "source_name": "韩国联合通讯社（Yonhap）",
+      "source_url": "https://www.yna.co.kr/view/AKR20261126159700003",
+      "source_published_date": "2026-11-26",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "组织重组已实施/HA与HVAC业务分设",
+        "国家/地区": "韩国/全球",
+        "新闻标注": "今日新增/竞品动态",
+        "影响程度": "中高",
+        "事件分类": "竞品动态/组织重组/生活家电/HVAC"
+      }
+    }
+  ]
+}
