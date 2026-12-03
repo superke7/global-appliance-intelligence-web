@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261204-0715",
+  "generated_at_bjt": "2026-12-04T06:51:04+08:00",
+  "target_publish_at_bjt": "2026-12-04T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261204-001",
+      "title": "欧盟成员国就工业加速法案“欧洲偏好”范围展开政策辩论，强调兼顾产业差异与可执行性",
+      "excerpt": "欧盟成员国部长讨论工业加速法案，强调优化“欧洲偏好”适用范围、兼顾产业差异并确保规则简单可执行。",
+      "content_html": "<p>欧盟竞争力理事会12月3日就工业加速法案（IAA）举行政策辩论。成员国部长强调，应把“欧洲偏好”的适用范围设在既能推动欧洲工业增长与韧性、又能兼顾重要行业不同处境的合理边界，并要求规则简单、明确、可执行。法案还涉及以公共采购和公共支持刺激低碳及欧盟制造产品需求、简化工业项目许可，以及使外国直接投资更好支持欧盟产业发展。理事会背景文件显示，主席国此前计划在12月9日寻求常驻代表委员会（Coreper）授权；截至本次会议结果发布，尚未形成最终理事会立场或完成立法。</p><p>背景补充：工业加速法案是横向产业政策工具，其“欧洲偏好”和原产资格规则可能影响家电、HVAC及相关零部件在公共采购和补贴项目中的市场准入。</p><p>信息来源：</p><p>原始来源：欧盟理事会<br>https://www.consilium.europa.eu/en/meetings/compet/2026/12/03/</p><p>补充来源：欧盟理事会<br>https://www.consilium.europa.eu/media/10xmrazm/background_note_for_the_compet_council_03_04_12_2026_final-v3.pdf</p>",
+      "source_name": "欧盟理事会",
+      "source_url": "https://www.consilium.europa.eu/en/meetings/compet/2026/12/03/",
+      "source_published_date": "2026-12-03",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-iaa-equivalent-origin-2026",
+        "title": "欧盟工业加速法案“等同欧盟原产”规则",
+        "date": "2026-03-04",
+        "latest_progress": "欧盟竞争力理事会12月3日就工业加速法案（IAA）举行政策辩论。成员国部长强调，应把“欧洲偏好”的适用范围设在既能推动欧洲工业增长与韧性、又能兼顾重要行业不同处境的合理边界，并要求规则简单、明确、可执行。法案还涉及以公共采购和公共支持刺激低碳及欧盟制造产品需求、简化工业项目许可，以及使外国直接投资更好支持欧盟产业发展。理事会背景文件显示，主席国此前计划在12月9日寻求常驻代表委员会（Coreper）授权；截至本次会议结果发布，尚未形成最终理事会立场或完成立法。背景补充：工业加速法案是横向产业政策工具，其“欧洲偏好”和原产资格规则可能影响家电、HVAC及相关零部件在公共采购和补贴项目中的市场准入。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "欧洲"
+        ],
+        "entities": [
+          "欧盟理事会",
+          "欧盟成员国",
+          "欧盟委员会"
+        ],
+        "category": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261204-002",
+      "title": "韩国小家电制造商韩一电机拟在柬埔寨建设水泵与电风扇工厂",
+      "excerpt": "韩国韩一电机向柬埔寨投资主管机构披露水泵和电风扇工厂计划，拟以柬埔寨作为东南亚生产与分销基地。",
+      "content_html": "<p>柬埔寨发展理事会（CDC）11月26日通报，韩国Hanil Electric（韩一电机）首席执行官Kang Jae Sung率团与柬埔寨投资委员会会谈，并介绍在柬埔寨投资建设水泵和电风扇工厂的计划。公司拟将柬埔寨作为面向东南亚市场的生产与分销基地，并请求政府协助申请合格投资项目登记、寻找厂址、保障稳定供电及对接本地供应商。柬方表示将协调相关程序。公告未披露投资金额、具体厂址、产能或开工投产时间，项目仍处前期协调阶段。</p><p>背景补充：韩一电机成立于1964年，主营水泵和家用电器。该计划若推进，将为其新增东南亚制造与区域分销节点。</p><p>信息来源：</p><p>原始来源：柬埔寨发展理事会（CDC）<br>https://cdc.gov.kh/km/recent-news/working-meeting-with-hanil-electric-co-ltd-delegation/</p><p>补充来源：Construction &amp; Property<br>https://construction-property.com/south-korean-manufacturer-hanil-electric-plans-water-pump-and-fan-factory-in-cambodia-for-regional-export/</p>",
+      "source_name": "柬埔寨发展理事会（CDC）",
+      "source_url": "https://cdc.gov.kh/km/recent-news/working-meeting-with-hanil-electric-co-ltd-delegation/",
+      "source_published_date": "2026-11-26",
+      "event_action": "create",
+      "event": {
+        "event_key": "hanil-cambodia-pump-fan-plant-2026",
+        "title": "韩一电机柬埔寨水泵与电风扇工厂投资计划",
+        "date": "2026-11-26",
+        "latest_progress": "柬埔寨发展理事会（CDC）11月26日通报，韩国Hanil Electric（韩一电机）首席执行官Kang Jae Sung率团与柬埔寨投资委员会会谈，并介绍在柬埔寨投资建设水泵和电风扇工厂的计划。公司拟将柬埔寨作为面向东南亚市场的生产与分销基地，并请求政府协助申请合格投资项目登记、寻找厂址、保障稳定供电及对接本地供应商。柬方表示将协调相关程序。公告未披露投资金额、具体厂址、产能或开工投产时间，项目仍处前期协调阶段。背景补充：韩一电机成立于1964年，主营水泵和家用电器。该计划若推进，将为其新增东南亚制造与区域分销节点。",
+        "status": "announced",
+        "countries": [
+          "韩国",
+          "柬埔寨",
+          "东南亚"
+        ],
+        "entities": [
+          "Hanil Electric",
+          "柬埔寨发展理事会",
+          "柬埔寨投资委员会"
+        ],
+        "category": "制造与产能"
+      },
+      "news_labels": {
+        "事件阶段": "投资计划披露/申请项目登记与选址等前期协调",
+        "国家/地区": "韩国/柬埔寨/东南亚",
+        "新闻标注": "今日新增/新事件",
+        "影响程度": "中高",
+        "事件分类": "制造与产能/海外投资/小家电/东南亚"
+      }
+    }
+  ]
+}
