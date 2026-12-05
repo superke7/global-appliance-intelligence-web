@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261206-0715",
+  "generated_at_bjt": "2026-12-06T06:50:25+08:00",
+  "target_publish_at_bjt": "2026-12-06T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261206-001",
+      "title": "日本家电零售集团Nojima完成收购日立家电业务，KADENOVA正式运营",
+      "excerpt": "Nojima控制的特殊目的公司完成收购KADENOVA 80.1%股权，KADENOVA同时取得Arçelik Hitachi Home Appliances全部股权并启动运营。",
+      "content_html": "日立集团、Nojima与KADENOVA 12月1日宣布，Nojima控制的特殊目的公司已完成收购KADENOVA 80.1%股权，日立Global Life Solutions（GLS）继续持有19.9%。KADENOVA同时完成收购Arçelik所持Arçelik Hitachi Home Appliances（AHHA）60%股权，至此持有AHHA全部股权，并把日本国内与海外的日立品牌家电经营资源统一纳入KADENOVA。新公司已启动运营，继续负责日立品牌家电的企划、研发、制造、销售和售后服务，主要制造基地位于日本栃木县栃木市和茨城县日立市。背景补充：KADENOVA由日立家电业务承继设立，交易完成后成为Nojima集团子公司；AHHA原为Arçelik与日立GLS的海外家电合资平台。\n\n信息来源：\n原始来源：日立集团\nhttps://www.hitachi.com/en/press/articles/2026/12/1201/\n补充来源：Nojima\nhttps://www.nojima.co.jp/wp-content/uploads/2026/12/8783b52c994ea78b739c16304dd6850b.pdf",
+      "source_name": "日立集团",
+      "source_url": "https://www.hitachi.com/en/press/articles/2026/12/1201/",
+      "source_published_date": "2026-12-01",
+      "event_action": "create",
+      "event": {
+        "event_key": "nojima-kadenova-hitachi-appliance-2026",
+        "title": "Nojima收购日立家电业务并整合Arçelik Hitachi",
+        "date": "2026-12-01",
+        "latest_progress": "交易完成，新公司启动运营，国内外日立品牌家电业务完成整合",
+        "status": "implemented",
+        "countries": [
+          "日本",
+          "土耳其"
+        ],
+        "entities": [
+          "Nojima",
+          "KADENOVA",
+          "日立Global Life Solutions",
+          "Arçelik Hitachi Home Appliances"
+        ],
+        "category": "投资与合作"
+      },
+      "news_labels": {
+        "事件阶段": "交易完成/新公司启动运营/国内外家电业务整合",
+        "国家/地区": "日本/全球/土耳其",
+        "新闻标注": "今日新增/新事件",
+        "影响程度": "高",
+        "事件分类": "投资与合作/并购交割/家电业务重组"
+      }
+    },
+    {
+      "public_id": "gai-20261206-002",
+      "title": "爱尔兰暖通集团Trane Technologies完成收购Cancoil，纳入加美换热器业务",
+      "excerpt": "Trane Technologies完成收购Cancoil，将其加拿大安大略省和美国得克萨斯州业务纳入集团，以加强换热能力与供应链韧性。",
+      "content_html": "Trane Technologies 12月2日宣布，已完成对北美换热产品制造商Cancoil Thermal Corporation的收购。交易将Cancoil在加拿大Ontario（安大略省）以及美国Jacksonville（杰克逊维尔，得克萨斯州）的业务纳入集团。Trane表示，此次收购将加强其换热技术能力和供应链韧性，Cancoil将继续按现有方式服务客户。背景补充：双方于10月21日公布收购协议；Cancoil主要生产流体冷却器、风冷冷凝器及定制翅片管盘管，服务商用制冷、冷水机组和空气侧设备等应用。\n\n信息来源：\n原始来源：Trane Technologies\nhttps://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Completes-Acquisition-of-Cancoil/default.aspx\n补充来源：Trane Technologies\nhttps://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Cancoil-Strengthening-Supply-Chain-Resiliency-and-Thermal-Management-Expertise/default.aspx",
+      "source_name": "Trane Technologies",
+      "source_url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Completes-Acquisition-of-Cancoil/default.aspx",
+      "source_published_date": "2026-12-02",
+      "event_action": "update",
+      "event": {
+        "event_key": "trane-cancoil-acquisition-2026",
+        "title": "Trane Technologies收购Cancoil换热器制造业务",
+        "date": "2026-10-21",
+        "latest_progress": "2026年12月2日完成收购，Cancoil加拿大和美国业务纳入Trane Technologies",
+        "status": "implemented",
+        "countries": [
+          "爱尔兰",
+          "加拿大",
+          "美国"
+        ],
+        "entities": [
+          "Trane Technologies",
+          "Cancoil Thermal Corporation"
+        ],
+        "category": "投资与合作"
+      }
+    }
+  ]
+}
