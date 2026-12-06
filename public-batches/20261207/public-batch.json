@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261207-0715",
+  "generated_at_bjt": "2026-12-07T06:49:17+08:00",
+  "target_publish_at_bjt": "2026-12-07T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261207-001",
+      "title": "据Bloomberg报道，三星接近以约150亿美元收购美国热管理企业Modexus",
+      "excerpt": "Bloomberg称三星正就约150亿美元全现金收购Modexus进行高级谈判，最快可能于下周宣布；尚无最终决定，谈判仍可能变化或告吹。",
+      "content_html": "Bloomberg 12月4日晚报道，三星电子正与美国热管理系统企业Modexus Solutions就约150亿美元的全现金收购进行高级谈判，交易最快可能于下周宣布。报道同时强调，双方尚未作出最终决定，公布时间可能变化，谈判也可能告吹。三星向韩国媒体表示无法确认相关谈判，Modexus拒绝置评。背景补充：Modexus原名Modine Manufacturing，在剥离汽车零部件业务后聚焦热管理，业务覆盖数据中心冷却、商用HVAC（供暖、通风与空调）及制冷；若交易完成，将进一步扩大三星继收购FläktGroup后的HVAC与气候业务布局。\n\n信息来源：\n原始来源：Bloomberg\nhttps://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions\n补充来源：Korea Herald\nhttps://www.koreaherald.com/article/10960428",
+      "source_name": "Bloomberg",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+      "source_published_date": "2026-12-05",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "高级谈判/尚未签约/交易可能变化或告吹",
+        "国家/地区": "韩国/美国/全球",
+        "新闻标注": "今日新增/重大交易传闻/无Event",
+        "影响程度": "高",
+        "事件分类": "竞品动态/并购谈判/HVAC与热管理"
+      }
+    },
+    {
+      "public_id": "gai-20261207-002",
+      "title": "欧盟三季度R134a、R410A价格环比下降4%和5%，R290上涨5%",
+      "excerpt": "欧盟三季度制冷剂监测显示，R134a和R410A价格环比分别下降4%和5%，R290上涨5%，HFC配额授权平均采购价环比下降3%。",
+      "content_html": "欧盟2026年第三季度制冷剂价格监测显示，在不含终端用户价格的全供应链口径下，R134a和R410A价格较第二季度分别下降4%和5%，同比则分别下降6%和4%。替代制冷剂中，R32环比下降11%，R448A下降4%，R452A下降6%；天然制冷剂R290（丙烷制冷剂）上涨5%，R744（二氧化碳制冷剂）上涨1%。HFC配额授权平均采购价约为16.35欧元/吨二氧化碳当量，环比下降3%，欧盟制冷剂供应总体稳定。背景补充：本次调查覆盖12个欧盟成员国的54家企业，包括气体生产商、经销商、设备制造商和服务企业，反映欧盟F-gas配额体系下的季度市场变化。\n\n信息来源：\n原始来源：欧盟制冷剂价格监测报告\nhttps://www.nvkl.nl/wp-content/uploads/2026/12/Excerpt-Price-monitoring-Q3-2026.pdf\n补充来源：NVKL\nhttps://www.nvkl.nl/2026/12/04/europese-prijsontwikkeling-f-gassen/",
+      "source_name": "欧盟制冷剂价格监测报告",
+      "source_url": "https://www.nvkl.nl/wp-content/uploads/2026/12/Excerpt-Price-monitoring-Q3-2026.pdf",
+      "source_published_date": "2026-12-04",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "季度监测结果发布/制冷剂与配额价格变动",
+        "国家/地区": "欧盟/欧洲",
+        "新闻标注": "今日新增/市场价格信号/无Event",
+        "影响程度": "中",
+        "事件分类": "市场与供应链/制冷剂/F-gas"
+      }
+    }
+  ]
+}
