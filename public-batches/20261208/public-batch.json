@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261208-0715",
+  "generated_at_bjt": "2026-12-08T06:50:08+08:00",
+  "target_publish_at_bjt": "2026-12-08T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261208-001",
+      "title": "土耳其综合集团Koç Holding拟以16.85亿欧元估值收购德国换热器企业Güntner 75%股权",
+      "excerpt": "Koç Holding已签署股份购买协议，拟按16.85亿欧元股权价值收购Güntner 75%股权；交易待股东及监管批准，预计2027年上半年完成。",
+      "content_html": "Koç Holding 12月7日公告，已与A-HEAT签署股份购买协议，拟按16.85亿欧元股权价值间接收购德国Güntner Group 75%股权，A-HEAT保留25%。交易仍需A-HEAT股东大会及竞争和其他监管机构批准，预计2027年上半年完成。Güntner产品包括干式冷却器、空气冷却器、冷凝器、气体冷却器和混合冷却器，服务商用及工业制冷、工业热泵、能源系统和数据中心等市场。背景补充：Güntner创立于1931年，在巴西、印度尼西亚、匈牙利、墨西哥和罗马尼亚设有五个生产基地。\n\n信息来源：\n原始来源：Koç Holding\nhttps://www.koc.com.tr/media-center/latest-news/2026/agreement-to-acquire-a-majority-stake-in-guntner-group\n补充来源：土耳其公众披露平台（KAP）\nhttps://kap.org.tr/en/Bildirim/1707069",
+      "source_name": "Koç Holding",
+      "source_url": "https://www.koc.com.tr/media-center/latest-news/2026/agreement-to-acquire-a-majority-stake-in-guntner-group",
+      "source_published_date": "2026-12-07",
+      "event_action": "create",
+      "event": {
+        "event_key": "koc-guntner-acquisition-2026",
+        "title": "Koç Holding收购Güntner多数股权",
+        "date": "2026-12-07",
+        "latest_progress": "Koç Holding签署协议拟收购Güntner 75%股权，交易待股东及监管批准",
+        "status": "announced",
+        "countries": [
+          "土耳其",
+          "德国",
+          "全球"
+        ],
+        "entities": [
+          "Koç Holding",
+          "Güntner Group",
+          "A-HEAT"
+        ],
+        "category": "投资与合作"
+      }
+    },
+    {
+      "public_id": "gai-20261208-002",
+      "title": "欧盟明确挪威和冰岛2027年起全面适用CBAM，50吨门槛跨三地合并计算",
+      "excerpt": "欧盟实施说明确认挪威、冰岛自2027年起全面适用CBAM，钢铁、铝等四类货物50吨年度门槛按欧盟、挪威和冰岛三地进口合并计算。",
+      "content_html": "欧盟委员会12月4日发布实施说明，确认挪威和冰岛自2027年1月1日起全面适用CBAM（碳边境调节机制），列支敦士登不适用。相关欧洲经济区联合委员会决定已于11月18日生效，挪威和冰岛经营者自该日起可向本国主管机构申请CBAM授权。自2027年起，钢铁、铝、化肥和水泥进口适用的年度累计50吨门槛，将按欧盟、挪威和冰岛三个关税辖区合并计算；电力和氢进口不设该数量门槛。该安排可通过钢铝等上游材料申报和碳成本传导至家电供应链。\n\n信息来源：\n原始来源：欧盟委员会\nhttps://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+      "source_name": "欧盟委员会",
+      "source_url": "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf",
+      "source_published_date": "2026-12-04",
+      "event_action": "update",
+      "event": {
+        "event_key": "eea-cbam-incorporation-2026",
+        "title": "欧洲经济区纳入欧盟碳边境调节机制",
+        "date": "2026-09-25",
+        "latest_progress": "欧盟明确挪威和冰岛2027年起全面适用CBAM，并按三地进口合并计算50吨门槛",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "挪威",
+          "冰岛"
+        ],
+        "entities": [
+          "欧盟委员会",
+          "挪威政府",
+          "冰岛政府"
+        ],
+        "category": "贸易与政策"
+      }
+    }
+  ]
+}
