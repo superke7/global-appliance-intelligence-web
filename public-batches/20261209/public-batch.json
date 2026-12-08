@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261209-0715",
+  "generated_at_bjt": "2026-12-09T06:50:39+08:00",
+  "target_publish_at_bjt": "2026-12-09T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261209-001",
+      "title": "美国家电与HVAC零部件分销商Parts Town称PartsIQ将复杂配件识别时间从逾1小时缩短至30秒",
+      "excerpt": "Parts Town正式推出PartsIQ；公司称5—10月试点中复杂配件识别由逾1小时缩至30秒，当前用于商用餐饮与HVAC零部件，后续拟扩展至住宅家电。",
+      "content_html": "Parts Town Unlimited 12月8日宣布正式推出PartsIQ，用于在客户提供信息有限时识别商用餐饮和HVAC设备零部件。公司称，2026年5月至10月试点期间，复杂配件识别时间由超过1小时缩短至30秒，相关询单转化为订单的比例提高约107%；但未披露样本量、起始转化率或识别准确率。该工具目前供内部客服团队使用，后续计划扩展至住宅家电、欧洲REPA业务及Partstown.com。背景补充：Parts Town总部位于美国伊利诺伊州，是原厂零部件分销商，业务覆盖商用餐饮设备、住宅家电和HVAC售后市场。\n\n信息来源：\n原始来源：Parts Town Unlimited\nhttps://www.globenewswire.com/news-release/2026/12/08/3417490/0/en/parts-town-unlimited-launches-partsiq-taking-complex-parts-identification-to-a-30-second-task.html\n补充来源：Distribution Strategy Group\nhttps://distributionstrategy.com/2026/12/parts-town-uses-ai-to-cut-complex-parts-identification-to-30-seconds/",
+      "source_name": "Parts Town Unlimited",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417490/0/en/parts-town-unlimited-launches-partsiq-taking-complex-parts-identification-to-a-30-second-task.html",
+      "source_published_date": "2026-12-08",
+      "event_action": "none"
+    }
+  ]
+}
