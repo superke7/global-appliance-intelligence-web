@@ -145,3 +145,17 @@ assert "法国" in parser.entries["gai-20261002-003"]["data-geos"].split("|")
 assert "欧盟" in parser.entries["gai-20261002-003"]["data-geos"].split("|")
 
 print("Public keyword and three-facet browser, original labels and private-field rejection verified.")
+
+# Reviewed Dec 3–9 metadata repair: exact Sheet labels, original public IDs.
+reviewed_dec = json.loads((ROOT / "config/news-labels/part-08.json").read_text(encoding="utf-8"))["items"]
+assert len(reviewed_dec) == 8
+for pid, labels in reviewed_dec.items():
+    assert pid in parser.entries, pid
+    article = (built / "articles" / pid / "index.html").read_text(encoding="utf-8")
+    assert "新闻标签" in article and labels["事件阶段"] in article, pid
+    assert parser.entries[pid]["data-impact"] == normalize_labels(labels)["tags"]["impact"], pid
+assert parser.entries["gai-20261203-003"]["data-stage"] == "规划拟议"
+assert parser.entries["gai-20261208-001"]["data-stage"] == "已宣布待实施"
+assert "冰岛" in parser.entries["gai-20261208-002"]["data-geos"].split("|")
+assert normalize_labels(dict(reviewed_dec["gai-20261203-003"], 事件阶段="行业联合倡议/尚待正式提案"))["tags"]["stage"] == "规划拟议"
+print("Eight reviewed December articles and early-policy label regression checks OK")
