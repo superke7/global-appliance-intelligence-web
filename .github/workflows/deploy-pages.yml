@@ -15,10 +15,7 @@ on:
       - "config/news-geo-hierarchy.json"
       - "publishing/news_taxonomy.py"
       - ".github/workflows/deploy-pages.yml"
-  # Daily Beijing 07:30 fallback snapshot: a push of an approved public batch also triggers a build.
-  # GitHub Actions uses UTC; 23:30 UTC = 07:30 Beijing the following day.
-  schedule:
-    - cron: "30 23 * * *"
+  # Daily freshness fallback is conditional in verify-daily-publication.yml.
   workflow_dispatch:
 
 permissions:
@@ -137,6 +134,22 @@ jobs:
           assert backfill[0].findtext("guid") == old_item["public_id"], "Historical backfill ID mismatch"
           assert "历史新闻正文" in backfill[0].findtext("content:encoded", namespaces=ns), "RSS full article missing"
           print("RSS regression checks OK: yesterday-only empty; zero-news empty; same-day historical backfill")
+          # Regression: both HTML and plain-text source tails, with no duplicate module.
+          for tail in (
+              "<p>信息来源：</p><p>原始来源：模拟来源<br>https://example.com/story</p><p>补充来源：补充机构<br>https://example.org/second?a=1&amp;b=2</p>",
+              "\n\n信息来源：\n原始来源：模拟来源\nhttps://example.com/story\n补充来源：补充机构\nhttps://example.org/second?a=1&b=2",
+              "<p>信息来源：<br>原始来源：模拟来源<br>https://example.com/story<br>补充来源：补充机构<br>https://example.org/second?a=1&amp;b=2</p>",
+          ):
+              fixture = dict(old_item, content_html="<p>完整事实正文</p>" + tail)
+              rendered = builder.rss_content_html(fixture)
+              assert rendered.count("信息来源：") == 1, rendered
+              assert rendered.count("https://example.com/story") == 1, rendered
+              assert "补充来源：补充机构" in rendered and "https://example.org/second?a=1&amp;b=2" in rendered, rendered
+              assert "<a " not in rendered and "完整事实正文" in rendered, rendered
+              assert len(builder.extract_original_sources(fixture)) == 2
+          original_only = builder.rss_content_html(old_item)
+          assert original_only.count("原始来源：") == 1 and "补充来源：" not in original_only
+          print("RSS source formatting regression checks OK")
           PY
 
       - name: Verify rendered news label filters

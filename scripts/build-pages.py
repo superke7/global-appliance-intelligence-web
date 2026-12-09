@@ -180,30 +180,25 @@ class PublicHTMLSanitizer(HTMLParser):
         return "".join(self.out)
 
 
-def strip_supplemental_source_blocks(value) -> str:
+def split_source_tail(value):
+    """Separate only the explicit, final source module from factual prose."""
     raw = str(value or "")
-    if not raw:
-        return ""
-    # “补充来源”中的链接会继续由下方“原始来源”统一展示，正文不重复显示。
-    # 兼容 <p>、<div>、<li> 等常见块级标签，以及标签内含链接/强调标签的情况。
-    patterns = [
-        r"<p\b[^>]*>\s*(?:<[^>]+>\s*)*补充来源\s*[：:]?.*?</p>",
-        r"<div\b[^>]*>\s*(?:<[^>]+>\s*)*补充来源\s*[：:]?.*?</div>",
-        r"<li\b[^>]*>\s*(?:<[^>]+>\s*)*补充来源\s*[：:]?.*?</li>",
-    ]
-    for pattern in patterns:
-        raw = re.sub(pattern, "", raw, flags=re.IGNORECASE | re.DOTALL)
-    return raw
+    pattern = r"(?im)(?:^[ \t]*信息来源[：:]|<(?:p|div|li)\b[^>]*>\s*(?:<strong>\s*)?信息来源[：:])"
+    matches = list(re.finditer(pattern, raw))
+    if matches:
+        at = matches[-1].start()
+        return raw[:at].rstrip(), raw[at:]
+    return raw, ""
 
 
 def sanitize_content_html(value) -> str:
     if not value:
         return ""
+    body, _ = split_source_tail(value)
     parser = PublicHTMLSanitizer()
-    parser.feed(strip_supplemental_source_blocks(value))
+    parser.feed(body)
     parser.close()
     return parser.get_html()
-
 
 class SourceLinkExtractor(HTMLParser):
     def __init__(self):
@@ -234,26 +229,63 @@ class SourceLinkExtractor(HTMLParser):
             self.current_text = []
 
 
+class SourceTextParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in {"p", "div", "li", "br"}:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in {"p", "div", "li"}:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+
 def extract_original_sources(item: dict):
-    sources = []
-    seen = set()
-    primary_url = safe_external_url(item.get("source_url"))
-    if primary_url:
-        sources.append((primary_url, str(item.get("source_name") or "").strip() or urlparse(primary_url).netloc))
-        seen.add(primary_url)
-
-    content_html = str(item.get("content_html") or "")
-    if content_html:
-        parser = SourceLinkExtractor()
-        parser.feed(content_html)
+    primary = safe_external_url(item.get("source_url"))
+    if not primary:
+        return []
+    sources = [(primary, str(item.get("source_name") or "").strip() or urlparse(primary).netloc)]
+    body, tail = split_source_tail(item.get("content_html"))
+    if tail:
+        parser = SourceTextParser()
+        parser.feed(tail)
         parser.close()
-        for url, label in parser.links:
-            if not url or url in seen:
-                continue
-            sources.append((url, label or urlparse(url).netloc))
-            seen.add(url)
+        text = "".join(parser.parts)
+        # New contract: name and visible URL on separate lines.
+        match = re.search(r"(?:^|\n)[ \t]*补充来源[：:][ \t]*([^\n]+?)\s*\n\s*(https?://[^\s<>]+)", text)
+        if match:
+            url = safe_external_url(match.group(2))
+            if url and url != primary:
+                sources.append((url, match.group(1).strip()))
+                return sources
+        # Legacy linked source module; only a named supplemental section.
+        supplemental = re.search(r"补充来源[：:]", tail)
+        if supplemental:
+            links = SourceLinkExtractor()
+            links.feed(tail[supplemental.end():])
+            links.close()
+            for url, label in links.links:
+                if url and url != primary:
+                    sources.append((url, label or urlparse(url).netloc))
+                    break
+    else:
+        # Backward compatibility for already-published, explicitly labelled sources.
+        supplemental = re.search(r"补充来源[：:]", body)
+        if supplemental:
+            links = SourceLinkExtractor()
+            links.feed(body[supplemental.end():])
+            links.close()
+            for url, label in links.links:
+                if url and url != primary:
+                    sources.append((url, label or urlparse(url).netloc))
+                    break
     return sources
-
 
 def parse_bjt_timestamp(value):
     if not value:
@@ -290,37 +322,29 @@ def cdata(value) -> str:
 
 
 def rss_source_html(item: dict):
-    source_date = html.escape(str(item.get("source_published_date") or ""))
     sources = extract_original_sources(item)
-    details = []
-    if sources:
-        source_links = "；".join(
-            f'<a href="{html.escape(url, quote=True)}" rel="noopener noreferrer external">{html.escape(label)}</a>'
-            for url, label in sources
-        )
-        details.append(f"<strong>来源：</strong>{source_links}")
-    elif item.get("source_name"):
-        details.append(f"<strong>来源：</strong>{html.escape(str(item.get('source_name')))}")
-    if source_date:
-        details.append(f"<strong>来源日期：</strong>{source_date}")
-    return "｜".join(details)
+    if not sources:
+        return ""
+    rows = ["<p>信息来源：</p>"]
+    for index, (url, label) in enumerate(sources[:2]):
+        role = "原始来源" if index == 0 else "补充来源"
+        rows.append(f"<p>{role}：{html.escape(label)}<br>\n{html.escape(url)}</p>")
+    return "\n".join(rows)
 
 
 def rss_description_html(item: dict):
     excerpt = html.escape(str(item.get("excerpt") or ""))
-    source_line = rss_source_html(item)
-    return f"<p>{excerpt}</p>" + (f'<p class="gai-feed-source">{source_line}</p>' if source_line else "")
+    return f"<p>{excerpt}</p>"
 
 
 def rss_content_html(item: dict):
     content = sanitize_content_html(item.get("content_html"))
     if not content:
         content = f'<p>{html.escape(str(item.get("excerpt") or ""))}</p>'
-    source_line = rss_source_html(item)
-    if source_line and 'class="gai-feed-source"' not in content:
-        content = content.rstrip() + "\n" + f'<p class="gai-feed-source">{source_line}</p>'
+    source_block = rss_source_html(item)
+    if source_block:
+        content = content.rstrip() + "\n" + source_block
     return content
-
 
 def rss_pubdate(value):
     if value is None:
