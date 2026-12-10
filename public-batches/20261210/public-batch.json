@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261210-0715",
+  "generated_at_bjt": "2026-12-10T08:01:08+08:00",
+  "target_publish_at_bjt": "2026-12-10T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261210-001",
+      "title": "欧委会提出DiversifyEU多元化政策包及ReadyEU快速贸易应对工具，首批关注永磁体和逆变器",
+      "excerpt": "欧委会提出供应链多元化、贸易救济提速及ReadyEU快速应对工具，首批拟关注永磁体和逆变器。相关立法尚待审议。",
+      "content_html": "欧盟委员会12月9日公布DiversifyEU政策包，主要包括供应链多元化工具、加快贸易救济和ReadyEU快速执法行动与威慑工具，并配套成员国团结机制。多元化工具拟在识别高风险依赖后采取关税配额、出口限制、资金支持、替代供应激励等针对性措施；贸易救济修订拟使反倾销和反补贴措施最早较现行程序提前两个月。ReadyEU拟在第三国干扰欧盟合法贸易行动或欧盟基本利益面临紧迫严重危险时快速采取应对措施。欧盟贸易委员表示首批多元化工作拟关注永磁体和逆变器。相关工具仍需履行立法程序，并非已经对特定国家或家电整机实施进口限制。背景补充：永磁体及逆变器涉及电机、变频驱动等制造供应链。\n\n信息来源：\n原始来源：欧盟委员会\nhttps://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en\n补充来源：Reuters\nhttps://www.reuters.com/world/china/eu-propose-diversification-trade-strike-back-tools-protect-critical-supplies-2026-12-09/",
+      "source_name": "欧盟委员会",
+      "source_url": "https://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en",
+      "source_published_date": "2026-12-09",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-rapid-trade-response-france-germany-2026",
+        "title": "欧盟快速贸易反制工具法德联合提案",
+        "date": "2026-10-05",
+        "latest_progress": "欧委会提出供应链多元化、贸易救济提速及ReadyEU快速应对工具，首批拟关注永磁体和逆变器。相关立法尚待审议。",
+        "status": "announced",
+        "countries": [
+          "欧盟",
+          "全球"
+        ],
+        "entities": [
+          "欧盟委员会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "规划拟议/欧委会公布立法提案/待立法审议",
+        "国家/地区": "欧盟/全球",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/供应链多元化/贸易防御"
+      }
+    },
+    {
+      "public_id": "gai-20261210-002",
+      "title": "法国和意大利呼吁欧盟通过数字产品护照强制披露进口商品原产国",
+      "excerpt": "法意建议依据非优惠原产地规则，在数字产品护照框架内强制披露进口消费品原产国，并设置合理豁免与过渡期；尚非正式立法。",
+      "content_html": "法国和意大利在12月3日欧盟竞争力理事会会议材料中提出，建议欧委会通过数字产品护照（DPP）框架建立进口商品原产国信息强制披露制度，以改善消费者信息透明度和竞争条件。12月2日修订文件建议按欧盟海关法典的非优惠原产地规则确定原产国，原则上覆盖进入欧盟市场并销售给最终消费者的进口商品，允许对小件商品等设置合理豁免，在适当情况下以数字形式披露，并给予经营者合理过渡期。该倡议尚未转化为欧委会正式立法提案，具体适用产品、豁免和实施时间尚待确定。\n\n信息来源：\n原始来源：欧盟理事会（法意联合文件）\nhttps://data.consilium.europa.eu/doc/document/ST-16717-2026-REV-1/en/pdf",
+      "source_name": "欧盟理事会（法意联合文件）",
+      "source_url": "https://data.consilium.europa.eu/doc/document/ST-16717-2026-REV-1/en/pdf",
+      "source_published_date": "2026-12-02",
+      "event_action": "create",
+      "event": {
+        "event_key": "eu-dpp-import-origin-disclosure-2026",
+        "title": "欧盟进口商品数字产品护照原产国披露倡议",
+        "date": "2026-12-02",
+        "latest_progress": "法意建议依据非优惠原产地规则，在数字产品护照框架内强制披露进口消费品原产国，并设置合理豁免与过渡期；尚非正式立法。",
+        "status": "announced",
+        "countries": [
+          "法国",
+          "意大利",
+          "欧盟"
+        ],
+        "entities": [
+          "法国政府",
+          "意大利政府",
+          "欧盟理事会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "规划拟议/成员国联合政策倡议",
+        "国家/地区": "法国/意大利/欧盟",
+        "新闻标注": "历史补录/新事件",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/原产地/数字产品护照"
+      }
+    },
+    {
+      "public_id": "gai-20261210-003",
+      "title": "三星签署145亿美元收购美国热管理企业Modexus协议，扩大全球HVAC布局",
+      "excerpt": "三星拟以约145亿美元收购Modexus全部股权，标的在10国拥有29处制造基地。交易尚待股东及监管批准。",
+      "content_html": "三星电子12月9日宣布签署最终收购协议，拟以约145亿美元股权价值收购美国热管理及商用HVAC（供暖、通风与空调）企业Modexus Solutions全部股权。双方董事会已一致批准交易。三星称Modexus在北美、欧洲和亚洲10个国家拥有29处制造基地，其冷水机组、空气及液体冷却技术将与此前收购的FläktGroup形成互补。公司预计交易于2027年年中完成，仍需达到目标公司股东表决门槛、取得监管批准并满足其他交割条件；尚未完成收购。背景补充：该交易主要服务数据中心冷却战略，但标的也覆盖商用HVAC及相关制造业务。\n\n信息来源：\n原始来源：三星电子\nhttps://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth\n补充来源：Modexus Solutions\nhttps://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-and-Samsung-Announce-Definitive-Agreement-for-Samsung-to-Acquire-Modexus-for-267-35-Per-Share-in-Cash/default.aspx",
+      "source_name": "三星电子",
+      "source_url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "source_published_date": "2026-12-09",
+      "event_action": "create",
+      "event": {
+        "event_key": "samsung-modexus-acquisition-2026",
+        "title": "三星收购Modexus Solutions热管理业务",
+        "date": "2026-12-09",
+        "latest_progress": "三星拟以约145亿美元收购Modexus全部股权，标的在10国拥有29处制造基地。交易尚待股东及监管批准。",
+        "status": "announced",
+        "countries": [
+          "韩国",
+          "美国",
+          "全球"
+        ],
+        "entities": [
+          "三星电子",
+          "Modexus Solutions",
+          "FläktGroup"
+        ],
+        "category": "投资与合作"
+      },
+      "news_labels": {
+        "事件阶段": "已宣布待实施/最终收购协议签署/待股东与监管批准",
+        "国家/地区": "韩国/美国/全球",
+        "新闻标注": "今日新增/新事件",
+        "影响程度": "高",
+        "事件分类": "投资与合作/跨境并购/HVAC"
+      }
+    },
+    {
+      "public_id": "gai-20261210-004",
+      "title": "欧盟理事会批准签署并临时适用印欧自贸协定，计划12月16日正式签署",
+      "excerpt": "欧盟理事会授权签署及临时适用印欧自贸协定，计划12月16日签署，临时适用仍待双方内部程序。",
+      "content_html": "欧盟理事会12月9日宣布，批准签署欧盟与印度自由贸易协定，并授权在正式生效前临时适用。双方计划于12月16日在布鲁塞尔签署协定。理事会称，按现有贸易额计算，印度将对93%的欧盟进口额完全自由化、对另3.6%部分自由化；欧盟将对91.4%的印度进口额完全自由化，计入部分减让后接近99%。机械及电气设备属于拟降税的工业品范围之一，具体家电税号、降税节奏和原产地条件仍须依据协定附件核实。正式签署后仍需完成欧洲议会同意等程序；临时适用须双方通知各自已完成所需内部程序，并非本次授权即开始享受优惠税率。\n\n信息来源：\n原始来源：欧盟理事会\nhttps://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+      "source_name": "欧盟理事会",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+      "source_published_date": "2026-12-10",
+      "event_action": "update",
+      "event": {
+        "event_key": "india-eu-fta-2026",
+        "title": "印度—欧盟自由贸易协定",
+        "date": "2026-10-22",
+        "latest_progress": "欧盟理事会授权签署及临时适用印欧自贸协定，计划12月16日签署，临时适用仍待双方内部程序。",
+        "status": "announced",
+        "countries": [
+          "欧盟",
+          "印度"
+        ],
+        "entities": [
+          "欧盟理事会",
+          "印度政府"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "已宣布待实施/理事会授权签署及临时适用/待正式签署",
+        "国家/地区": "欧盟/印度",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/自由贸易协定"
+      }
+    },
+    {
+      "public_id": "gai-20261210-005",
+      "title": "墨西哥总统称G20期间美墨领导人会晤取决于临时关税协议进展",
+      "excerpt": "墨西哥总统称G20期间与美方领导人会晤取决于临时贸易协议进展，墨方寻求减轻钢铝及汽车关税。",
+      "content_html": "路透社12月9日报道，墨西哥总统辛鲍姆表示，是否在下周G20峰会期间与美国总统特朗普会面，取决于双方能否就减轻墨西哥出口关税达成临时协议。她称谈判已取得较大进展但仍有分歧；墨西哥正寻求减轻汽车、钢铁及铝关税。墨西哥经济部长在华盛顿继续磋商。此次双边谈判独立于更广泛的USMCA（美墨加协定）审查。具体税率、产品范围及协议生效日期尚未确定，钢铝制成品及相关制造供应链仍须等待正式文本。\n\n信息来源：\n原始来源：Reuters\nhttps://www.reuters.com/business/autos-transportation/us-mexico-meeting-g20-hinges-trade-deal-sheinbaum-says-2026-12-09/",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/business/autos-transportation/us-mexico-meeting-g20-hinges-trade-deal-sheinbaum-says-2026-12-09/",
+      "source_published_date": "2026-12-09",
+      "event_action": "update",
+      "event": {
+        "event_key": "mexico-customs-broker-usmca-2026",
+        "title": "墨西哥海关经纪代理计划、USMCA谈判及共同钢铝外部壁垒",
+        "date": "2026-07-18",
+        "latest_progress": "墨西哥总统称G20期间与美方领导人会晤取决于临时贸易协议进展，墨方寻求减轻钢铝及汽车关税。",
+        "status": "in_progress",
+        "countries": [
+          "墨西哥",
+          "美国"
+        ],
+        "entities": [
+          "墨西哥政府",
+          "美国政府"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "谈判磋商/官员表态/临时协议尚未达成",
+        "国家/地区": "墨西哥/美国",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/关税谈判/232"
+      }
+    },
+    {
+      "public_id": "gai-20261210-006",
+      "title": "越南加快推进对美贸易协定，原产地与中国投入品规则仍是谈判关注点",
+      "excerpt": "越南加快美越贸易协议磋商，中国投入品和反转运规则仍受关注；具体条款尚待确认。",
+      "content_html": "《金融时报》12月3日报道，在美国公布产能过剩301拟议措施后，越南加紧推进与美国的贸易协定。越南总理表示双方基本完成谈判、正处理签署前技术细节，并希望实际税率低于美方拟议上限。报道援引知情人士称，转运及从中国采购原材料问题仍是谈判难点，市场关注美方是否进一步收紧对中国投入品与投资的要求。报道所述限制属于谈判关切，并非已生效的全面限制，最终税率、原产地细则及签署时间尚待官方文本确认。\n\n信息来源：\n原始来源：Financial Times\nhttps://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4",
+      "source_name": "Financial Times",
+      "source_url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4",
+      "source_published_date": "2026-12-03",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-vietnam-trade-enforcement-2026",
+        "title": "美越贸易谈判、越南工厂现场核查及反转运联合执法",
+        "date": "2026-07-16",
+        "latest_progress": "越南加快美越贸易协议磋商，中国投入品和反转运规则仍受关注；具体条款尚待确认。",
+        "status": "in_progress",
+        "countries": [
+          "越南",
+          "美国",
+          "中国"
+        ],
+        "entities": [
+          "越南政府",
+          "美国政府"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "谈判磋商/待技术细节确认",
+        "国家/地区": "越南/美国/中国",
+        "新闻标注": "历史补录/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/贸易谈判/原产地"
+      }
+    },
+    {
+      "public_id": "gai-20261210-007",
+      "title": "美国对华产能过剩301拟议行动正式刊登联邦公报，明确征询案卷及听证程序",
+      "excerpt": "美国对华产能过剩301拟议行动正式刊登联邦公报，明确意见及听证案卷、1月5日征询截止和1月25日听证节点。措施尚未生效。",
+      "content_html": "美国贸易代表办公室对华结构性产能过剩301调查认定及拟议行动通知于12月3日正式刊登《联邦公报》（91 FR 78284，文件号2026-24549）。通知列明，书面意见提交和出席听证申请截止2027年1月5日，听证会定于1月25日开始；书面及反驳意见案卷编号USTR-2026-0278，出席申请案卷编号USTR-2026-0741。本次属于11月25日拟议措施的正式公报程序节点，既有拟议税率及豁免仍需按原文附件核对，并非宣布新的最终税率或措施已经生效。\n\n信息来源：\n原始来源：美国贸易代表办公室（Federal Register）\nhttps://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24549.htm",
+      "source_name": "美国贸易代表办公室（Federal Register）",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24549.htm",
+      "source_published_date": "2026-12-03",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-structural-overcapacity-301-2026",
+        "title": "美国产能过剩Section 301调查及拟议关税行动",
+        "date": "2026-03-11",
+        "latest_progress": "美国对华产能过剩301拟议行动正式刊登联邦公报，明确意见及听证案卷、1月5日征询截止和1月25日听证节点。措施尚未生效。",
+        "status": "in_progress",
+        "countries": [
+          "美国",
+          "中国"
+        ],
+        "entities": [
+          "美国贸易代表办公室"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "调查审查/联邦公报正式刊登/征求意见",
+        "国家/地区": "美国/中国",
+        "新闻标注": "历史补录/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/Section 301/产能过剩"
+      }
+    }
+  ]
+}
