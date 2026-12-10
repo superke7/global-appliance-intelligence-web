@@ -246,6 +246,10 @@
       "event_key": "samsung-china-appliance-sales-exit-2026",
       "date": "2026-05-07"
     },
+    "三星收购Modexus Solutions热管理业务": {
+      "event_key": "samsung-modexus-acquisition-2026",
+      "date": "2026-12-09"
+    },
     "三星韩国光州EHS热泵锅炉产线回迁与量产": {
       "event_key": "samsung-korea-ehs-heatpump-plant-2026",
       "date": "2026-08-19"
@@ -513,6 +517,10 @@
     "欧盟快速贸易反制工具法德联合提案": {
       "event_key": "eu-rapid-trade-response-france-germany-2026",
       "date": "2026-10-05"
+    },
+    "欧盟进口商品数字产品护照原产国披露倡议": {
+      "event_key": "eu-dpp-import-origin-disclosure-2026",
+      "date": "2026-12-02"
     },
     "江森自控美国得州Schertz商用HVAC制造项目": {
       "event_key": "johnson-controls-schertz-hvac-plant-2026",
