@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261211-0715",
+  "generated_at_bjt": "2026-12-11T06:49:36+08:00",
+  "target_publish_at_bjt": "2026-12-11T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261211-001",
+      "title": "美国国务卿称美印贸易协议未安排在G20宣布，剩余障碍或需数周处理",
+      "excerpt": "美国国务卿称美印协议已非常接近，但尚未安排在迈阿密G20峰会宣布，剩余障碍可能仍需数周处理。",
+      "content_html": "路透社12月10日报道，美国国务卿Marco Rubio（马尔科·鲁比奥）表示，美印贸易协议已取得重大进展、双方“非常接近”达成协议，但截至其发言时尚未安排在12月14日至15日迈阿密G20峰会期间宣布。他称剩余障碍并非不可克服，但可能还需要数周处理。路透社同时指出，双方2月已就临时贸易安排形成框架，但更广泛协议尚未最终确定；美国贸易代表此前称，若达成协议，美国对印度进口商品的拟议税率可由25%调整至17%。最终税率、商品范围、签署及生效时间仍须等待正式文本。\n\n信息来源：\n原始来源：Reuters\nhttps://www.reuters.com/world/india/india-us-unlikely-announce-trade-deal-miami-g20-summit-rubio-says-2026-12-10/\n补充来源：美国国务院记者会实录\nhttps://www.publicnow.com/view/F38B6F7A6F2F4CDAF5ADB5082AE283E0DE832A02",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/india-us-unlikely-announce-trade-deal-miami-g20-summit-rubio-says-2026-12-10/",
+      "source_published_date": "2026-12-10",
+      "event_action": "update",
+      "event": {
+        "event_key": "india-us-interim-trade-agreement-2026",
+        "title": "美印临时贸易协定框架调整与后续谈判",
+        "date": "2026-10-10",
+        "latest_progress": "美印协议已非常接近，但尚未安排在迈阿密G20峰会宣布，剩余障碍可能仍需数周处理。",
+        "status": "in_progress",
+        "countries": ["美国", "印度"],
+        "entities": ["美国国务院", "印度政府", "美国贸易代表办公室"],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "谈判磋商/未安排G20宣布/预计再需数周",
+        "国家/地区": "美国/印度",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/双边贸易协定/关税不确定性"
+      }
+    },
+    {
+      "public_id": "gai-20261211-002",
+      "title": "丹麦制冷部件企业Danfoss在墨西哥蒙特雷新增换热器和经济器产线",
+      "excerpt": "Danfoss墨西哥蒙特雷工厂新增钎焊板式换热器和经济器装配线，面向北美热泵与冷水机组客户。",
+      "content_html": "丹麦制冷部件企业Danfoss（丹佛斯）12月10日披露，其墨西哥Monterrey（蒙特雷，墨西哥东北部新莱昂州城市）工厂已新增钎焊板式换热器和经济器装配线，产品面向热泵和冷水机组。公司称，本地生产可缩短北美客户交付周期并强化供应链。该工厂2025年扩建后已陆续新增涡旋压缩机、BOCK压缩机、传感器和微通道换热器等产线，2026年9月又增加无油止回阀产线。本次公告未披露投资金额、具体产能或新增员工数。背景补充：经济器通过换热器与膨胀装置组合提升冷水机组容量和能效，本次新增产线属于Danfoss北美HVAC零部件区域化制造扩张。\n\n信息来源：\n原始来源：Cooling Post\nhttps://www.coolingpost.com/world-news/danfoss-adds-heat-exchanger-lines-at-monterrey-plant/\n补充来源：Danfoss企业材料\nhttps://fluidhandlingpro.com/news/danfoss-brazed-plate-heat-exchanger-economizer-production-mexico/",
+      "source_name": "Cooling Post",
+      "source_url": "https://www.coolingpost.com/world-news/danfoss-adds-heat-exchanger-lines-at-monterrey-plant/",
+      "source_published_date": "2026-12-10",
+      "event_action": "create",
+      "event": {
+        "event_key": "danfoss-monterrey-heat-exchanger-lines-2026",
+        "title": "丹佛斯墨西哥蒙特雷换热器及经济器产线扩张",
+        "date": "2026-12-10",
+        "latest_progress": "Danfoss墨西哥蒙特雷工厂新增钎焊板式换热器和经济器装配线，面向北美热泵与冷水机组客户。",
+        "status": "implemented",
+        "countries": ["丹麦", "墨西哥", "北美"],
+        "entities": ["Danfoss Climate Solutions"],
+        "category": "制造与产能"
+      },
+      "news_labels": {
+        "事件阶段": "产线已启动/区域制造扩张",
+        "国家/地区": "丹麦/墨西哥/北美",
+        "新闻标注": "今日新增/新事件",
+        "影响程度": "中高",
+        "事件分类": "制造与产能/HVAC零部件/墨西哥"
+      }
+    }
+  ]
+}
