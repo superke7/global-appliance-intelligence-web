@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261212-0715",
+  "generated_at_bjt": "2026-12-12T06:54:01+08:00",
+  "target_publish_at_bjt": "2026-12-12T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261212-001",
+      "title": "欧盟委员会提出《欧洲产品法案》，拟强化跨境电商产品合规与市场监管",
+      "excerpt": "欧盟委员会提出统一产品规则、强化线上交易和市场监管并推广数字产品护照；提案尚待欧洲议会和欧盟理事会审议。",
+      "content_html": "欧盟委员会12月10日提出《欧洲产品法案》，拟把多项横向产品义务整合进统一规则，强化海关和市场监管协作、线上交易合规及产品翻新框架，并推动以通用数字产品护照（DPP，用于承载产品合规与可持续信息的电子记录）提供数字化合规资料。欧委会还提出针对远程销售的欧盟市场监管费，但具体费率需由后续实施法案确定。欧洲家电协会APPLiA同日表示，提案仍应在产品没有欧盟境内责任经营者、且平台未履行核验义务时建立线上平台兜底责任。该提案尚待欧洲议会和欧盟理事会审议，相关义务尚未生效。\n\n信息来源：\n原始来源：欧盟委员会\nhttps://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2738/IP_26_2738_EN.pdf\n补充来源：APPLiA Europe\nhttps://www.applia-europe.eu/news/european-product-act-europe-can-no-longer-afford-gaps-in-product-enforcement",
+      "source_name": "欧盟委员会",
+      "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2738/IP_26_2738_EN.pdf",
+      "source_published_date": "2026-12-10",
+      "event_action": "create",
+      "event": {
+        "event_key": "eu-european-product-act-2026",
+        "title": "欧盟欧洲产品法案及市场监管改革",
+        "date": "2026-12-10",
+        "latest_progress": "欧盟委员会提出《欧洲产品法案》，拟整合横向产品义务、强化线上交易和市场监管并推广数字产品护照；提案等待欧洲议会和欧盟理事会审议。",
+        "status": "announced",
+        "countries": ["欧盟"],
+        "entities": ["欧盟委员会", "欧洲议会", "欧盟理事会", "APPLiA Europe"],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "法案提出",
+        "国家/地区": "欧盟",
+        "新闻标注": "新事件",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261212-002",
+      "title": "欧洲家电协会称欧盟12月竞争力会议未推进家电行动计划，再次要求2027年出台专项方案",
+      "excerpt": "APPLiA称欧盟12月竞争力会议未对家电专项行动计划作出进一步承诺，并再次要求2027年出台方案；欧盟机构尚未启动该计划。",
+      "content_html": "欧洲家电协会APPLiA 12月9日表示，欧盟12月竞争力理事会会议结束后，成员国仍未对家电产业专项行动计划作出进一步承诺。协会再次要求欧盟在2027年制定专项方案，重点包括纠正欧洲家电制造面临的竞争劣势、评估欧盟法规叠加产生的累计成本，以及改善欧洲工业投资条件。这是行业组织在11月提出行动计划主张后的新一轮政策倡议；欧盟机构尚未宣布启动该专项计划，具体措施、时间表和适用范围均未确定。\n\n信息来源：\n原始来源：APPLiA Europe\nhttps://www.applia-europe.eu/news/europe-cannot-afford-to-overlook-its-home-appliance-industry",
+      "source_name": "APPLiA Europe",
+      "source_url": "https://www.applia-europe.eu/news/europe-cannot-afford-to-overlook-its-home-appliance-industry",
+      "source_published_date": "2026-12-09",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-household-appliances-action-plan-2026",
+        "title": "欧盟家电产业专项行动计划倡议",
+        "date": "2026-09-24",
+        "latest_progress": "APPLiA称欧盟12月竞争力会议未对家电专项行动计划作出进一步承诺，再次要求欧盟在2027年制定专项方案。",
+        "status": "in_progress",
+        "countries": ["欧盟"],
+        "entities": ["APPLiA Europe", "欧盟委员会", "欧盟成员国"],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "行业政策倡议细化/要求2027年制定行动计划/尚未形成欧盟正式政策",
+        "国家/地区": "欧盟",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261212-003",
+      "title": "三星SmartThings家电保险优惠服务扩展至美国42个州",
+      "excerpt": "三星将Smart Home Savings扩展至美国42个州，参与保险商可考虑联网家电的漏水检测和提醒功能提供优惠，具体条件因州、住宅和保险商而异。",
+      "content_html": "三星电子12月10日宣布，其Smart Home Savings服务已从佛罗里达州和田纳西州试点扩展至美国42个州。符合条件且接入SmartThings的三星家电可向参与保险商提供漏水检测、远程提醒等智能家居功能信息，保险商据此可能提供保费优惠；具体节省金额取决于住宅、州和保险商，并非所有用户均自动获得折扣。该服务由三星与Hartford Steam Boiler（HSB，慕尼黑再保险旗下设备风险与物联网服务机构）开发，并采用Home Connectivity Alliance保险接口规范连接多家保险商。\n\n信息来源：\n原始来源：Samsung Electronics US Newsroom\nhttps://news.samsung.com/us/samsung-expands-smart-home-savings-42-us-states/",
+      "source_name": "Samsung Electronics US Newsroom",
+      "source_url": "https://news.samsung.com/us/samsung-expands-smart-home-savings-42-us-states/",
+      "source_published_date": "2026-12-10",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "推进中",
+        "国家/地区": "美国",
+        "新闻标注": "今日新增/独立资讯",
+        "影响程度": "中",
+        "事件分类": "市场与渠道"
+      }
+    }
+  ]
+}
