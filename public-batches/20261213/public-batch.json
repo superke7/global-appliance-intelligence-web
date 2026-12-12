@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261213-0715",
+  "generated_at_bjt": "2026-12-13T06:47:48+08:00",
+  "target_publish_at_bjt": "2026-12-13T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261213-001",
+      "title": "美国USTR认定墨西哥制造业产能过剩政策可适用301措施，具体行动待后续提出",
+      "excerpt": "USTR认定墨西哥相关制造业政策及做法可依据Section 301采取行动，但尚未公布具体措施、税率或生效日期。",
+      "content_html": "美国贸易代表办公室（USTR）12月11日认定，墨西哥与制造业结构性产能过剩和生产相关的政策及做法“不合理”，对美国商业构成负担或限制，因此可依据《1974年贸易法》Section 301第301(b)条采取行动。USTR同时发布调查报告，涉及汽车、信息通信技术、电气、金属和医疗等重点制造领域，并提及出口导向型税收激励、非市场经济体投入品和投资等因素。USTR表示将在未来另行提出具体应对措施；当前尚未公布新增关税税率、适用产品、豁免或生效日期，美墨贸易与经济安全谈判仍在继续。\n\n信息来源：\n原始来源：美国贸易代表办公室（USTR）\nhttps://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and\n补充来源：美国贸易代表办公室（USTR）调查报告\nhttps://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Report%20on%20Mexico%20%28121126%29.pdf",
+      "source_name": "美国贸易代表办公室（USTR）",
+      "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+      "source_published_date": "2026-12-11",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-structural-overcapacity-301-2026",
+        "title": "美国产能过剩Section 301调查及拟议关税行动",
+        "date": "2026-03-11",
+        "latest_progress": "USTR完成对墨西哥制造业结构性产能过剩政策的301调查认定，并表示后续另行提出具体应对措施。",
+        "status": "in_progress",
+        "countries": ["美国", "墨西哥"],
+        "entities": ["美国贸易代表办公室", "墨西哥政府"],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "调查认定完成/具体应对措施待提出",
+        "国家/地区": "美国/墨西哥",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/Section 301/结构性产能过剩"
+      }
+    },
+    {
+      "public_id": "gai-20261213-002",
+      "title": "美国官员称G20期间预计不会宣布美墨贸易协议，墨方反对301认定并继续谈判",
+      "excerpt": "美国官员称G20期间预计不会宣布美墨贸易协议；墨方反对301认定并继续就232关税、301措施和原产地问题谈判。",
+      "content_html": "路透社12月12日报道，一名美国高级官员表示，美墨和美加建设性谈判仍在继续，但预计不会在12月14日至15日举行的G20峰会期间宣布美墨贸易协议。墨西哥经济部反对美国对其产业政策的认定，强调墨西哥有权依国际承诺发展本国制造业，同时表示仍希望在影响双边经济关系的决定作出前达成谅解。墨方此前把降低汽车、钢铁和铝Section 232关税，以及避免未来Section 301新增措施列为临时协议的重要条件；汽车原产地规则和与中国有关的商品及投资限制仍是谈判分歧。协议尚未达成，最终关税、产品范围和时间表均待正式文件。\n\n信息来源：\n原始来源：Reuters\nhttps://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/\n补充来源：美国贸易代表办公室（USTR）\nhttps://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/",
+      "source_published_date": "2026-12-12",
+      "event_action": "update",
+      "event": {
+        "event_key": "mexico-customs-broker-usmca-2026",
+        "title": "墨西哥海关经纪代理计划、USMCA谈判及共同钢铝外部壁垒",
+        "date": "2026-07-18",
+        "latest_progress": "美墨贸易谈判继续，但美国官员称G20期间预计不会宣布协议；232关税、301措施和原产地问题仍待解决。",
+        "status": "in_progress",
+        "countries": ["美国", "墨西哥"],
+        "entities": ["美国政府", "墨西哥政府", "美国贸易代表办公室"],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "谈判磋商/G20预计不宣布协议/301认定后继续谈判",
+        "国家/地区": "美国/墨西哥",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/双边关税谈判/Section 232/Section 301/原产地"
+      }
+    }
+  ]
+}
