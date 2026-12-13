@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261214-0715",
+  "generated_at_bjt": "2026-12-14T06:50:05+08:00",
+  "target_publish_at_bjt": "2026-12-14T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261214-001",
+      "title": "美越拟在G20签署贸易协议，越南将对美国工业品实行零关税",
+      "excerpt": "美越计划在G20峰会期间签署贸易协议，越南将把美国工业品进口关税降至零；美国对越南商品的最终税率及协议生效安排仍待正式文本。",
+      "content_html": "路透社12月13日报道，美国贸易代表Jamieson Greer（杰米森·格里尔）表示，美越计划在本周G20峰会期间签署贸易协议，越南将在协议下把所有美国工业品进口关税降至零，并取消几乎全部美国农产品关税。白宫此前于12月12日表示，美国总统特朗普计划在峰会期间与越南国家主席苏林签署协议。Greer未披露美国对越南商品的最终税率；美国政府此前表示，若达成协议，越南商品适用税率上限为20%，谈判失败则可能升至35%。截至报道发布时，尚不清楚此次签署是否将结束全部谈判，最终文本、美国税率、产品豁免、原产地及生效安排仍待正式文件确认。\n\n信息来源：\n原始来源：Reuters\nhttps://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/\n补充来源：Reuters\nhttps://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
+      "source_published_date": "2026-12-13",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-vietnam-trade-enforcement-2026",
+        "title": "美越贸易谈判、越南工厂现场核查及反转运联合执法",
+        "date": "2026-07-16",
+        "latest_progress": "美越计划在G20峰会期间签署贸易协议，越南承诺把美国工业品进口关税降至零；最终文本和美国对越税率仍待公布。",
+        "status": "in_progress",
+        "countries": [
+          "美国",
+          "越南"
+        ],
+        "entities": [
+          "美国贸易代表办公室",
+          "白宫",
+          "越南政府"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "已宣布待实施/G20拟签署/最终文本与美方税率待公布",
+        "国家/地区": "美国/越南",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/双边贸易协定/关税/原产地"
+      }
+    },
+    {
+      "public_id": "gai-20261214-002",
+      "title": "三星与LG重组HVAC业务组织并加强北美渠道与服务布局",
+      "excerpt": "三星与LG近期均扩充HVAC业务组织，并通过北美分销会议、销售团队和维护服务业务强化当地市场布局。",
+      "content_html": "韩国《Herald Business》12月1日报道，三星电子与LG电子近期均调整并扩充HVAC（供暖、通风与空调）业务组织，并确认参加12月7日在美国圣迭戈举行的HARDI北美暖通分销行业会议。三星把原数字家电部门拆分为家电团队和独立HVAC团队，并加强销售力量，继续通过与Lennox的合资合作及既有收购业务拓展北美住宅和中小型商用空调市场。LG则在ES业务部门下新设Applied Business Division（应用业务部门），同时扩大维护、咨询、监控和安装等服务业务，强化北美、欧洲及亚洲本地运营基础。报道反映两家公司正从设备销售延伸至渠道关系和全生命周期服务，但未披露新的工厂投资、产能或独立交易。\n\n信息来源：\n原始来源：The Herald Business\nhttps://biz.heraldcorp.com/article/10957002",
+      "source_name": "The Herald Business",
+      "source_url": "https://biz.heraldcorp.com/article/10957002",
+      "source_published_date": "2026-12-01",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "推进中/组织重组/北美渠道与服务扩展",
+        "国家/地区": "韩国/北美",
+        "新闻标注": "今日新增/独立资讯",
+        "影响程度": "中",
+        "事件分类": "市场与渠道/HVAC组织与渠道布局"
+      }
+    }
+  ]
+}
