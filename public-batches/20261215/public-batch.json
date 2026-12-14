@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261215-0715",
+  "generated_at_bjt": "2026-12-15T06:55:53+08:00",
+  "target_publish_at_bjt": "2026-12-15T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261215-001",
+      "title": "美越确认贸易协议谈判实质完成，将启动签署及生效所需国内程序",
+      "excerpt": "美越确认双边贸易协议谈判取得实质性结论，将分别启动签署和生效所需国内程序；完整文本、美国对越最终税率、具体原产地规则及生效日期尚未公布。",
+      "content_html": "白宫12月14日发布美越联合声明称，美国总统特朗普与越南总书记、国家主席苏林确认，双方已就《对等、公平与平衡贸易协议》谈判达成实质性结论。美越将分别启动必要的国内程序，为协议正式签署和生效作准备；联合声明本身不等同于协议已经签署或生效。白宫同期事实清单称，协议最终完成后，越南将取消几乎全部美国工业品和农产品关税，减少非关税壁垒，加强知识产权保护与执法，进一步打击关税规避并在出口管制方面开展合作。当前完整协议文本、美国对越南商品的最终税率、具体原产地规则及生效日期尚未公布。\n\n信息来源：\n原始来源：The White House\nhttps://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/\n补充来源：The White House\nhttps://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+      "source_name": "The White House",
+      "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+      "source_published_date": "2026-12-14",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-vietnam-trade-enforcement-2026",
+        "title": "美越贸易谈判、越南工厂现场核查及反转运联合执法",
+        "date": "2026-07-16",
+        "latest_progress": "美越确认贸易协议谈判取得实质性结论，将启动签署和生效所需国内程序；完整文本、美国最终税率及生效日期仍待公布。",
+        "status": "in_progress",
+        "countries": [
+          "美国",
+          "越南"
+        ],
+        "entities": [
+          "白宫",
+          "美国政府",
+          "越南政府"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "谈判实质完成/启动签署及生效前国内程序/协议尚未生效",
+        "国家/地区": "美国/越南",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/双边贸易协定/关税/原产地"
+      }
+    },
+    {
+      "public_id": "gai-20261215-002",
+      "title": "墨西哥总统确认美墨不会在G20签署贸易协议，双方下周继续谈判",
+      "excerpt": "墨西哥总统确认美墨不会在G20期间签署双边贸易协议，双方同意暂缓并于下周继续谈判；汽车和金属关税、Section 301及原产地规则仍是分歧重点。",
+      "content_html": "路透社12月14日报道，墨西哥总统Claudia Sheinbaum（克劳迪娅·辛鲍姆）确认，美墨不会在本周G20峰会期间签署双边贸易协议。她表示，双方已同意暂缓签署并继续工作，预计下周举行新一轮会议，任何安排都必须获得双方同意且不能损害墨西哥利益。当前分歧包括墨西哥要求美国降低汽车和金属关税并避免拟议Section 301措施，美国则要求收紧原产地规则以及与中国相关的投资和商品限制。该双边安排独立于更广泛的USMCA审查，最终关税、产品范围及签署时间仍未确定。\n\n信息来源：\n原始来源：Reuters\nhttps://www.reuters.com/business/autos-transportation/us-mexico-will-not-sign-trade-pact-g20-sheinbaum-says-2026-12-14/\n补充来源：Associated Press\nhttps://apnews.com/article/896ea076bb6f0ff76894c01bfdeeb520",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/business/autos-transportation/us-mexico-will-not-sign-trade-pact-g20-sheinbaum-says-2026-12-14/",
+      "source_published_date": "2026-12-14",
+      "event_action": "update",
+      "event": {
+        "event_key": "mexico-customs-broker-usmca-2026",
+        "title": "墨西哥海关经纪代理计划、USMCA谈判及共同钢铝外部壁垒",
+        "date": "2026-07-18",
+        "latest_progress": "墨西哥总统确认美墨不会在G20期间签署双边贸易协议，双方将于下周继续就关税、Section 301和原产地规则等问题谈判。",
+        "status": "delayed",
+        "countries": [
+          "美国",
+          "墨西哥"
+        ],
+        "entities": [
+          "墨西哥政府",
+          "美国政府",
+          "美国贸易代表办公室"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "谈判延期/G20不签署/下周继续会谈",
+        "国家/地区": "美国/墨西哥",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/双边关税谈判/Section 232/Section 301/原产地"
+      }
+    }
+  ]
+}
