@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261217-0715",
+  "generated_at_bjt": "2026-12-17T06:50:31+08:00",
+  "target_publish_at_bjt": "2026-12-17T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261217-001",
+      "title": "欧盟工业加速器法案理事会授权讨论改至12月21日，议会委员会谈判决定已获全会宣布",
+      "excerpt": "欧盟理事会把工业加速器法案谈判授权讨论改至12月21日；欧洲议会委员会已通过报告并决定启动机构间谈判，但理事会授权、议会一读立场及法案生效均未完成。",
+      "content_html": "欧盟理事会12月16日发布的Coreper I（欧盟成员国常驻代表委员会第一部分）第二次修订议程显示，原拟12月16日讨论的《工业加速器法案》理事会谈判授权，已改至12月21日11:45（中欧时间）会议审议；议题仍是形成与欧洲议会谈判的理事会授权，文件号17079/26。截至该议程发布时，理事会尚未形成谈判授权。欧洲议会程序档案显示，联合委员会12月14日通过报告A10-0349/2026并决定启动机构间谈判，该决定于12月15日依议事规则第72条在全会宣布；程序状态仍为等待议会一读立场，法案尚未通过或生效。\n\n背景补充：该法案涉及战略产业投资和公共采购中的“欧洲制造”及等同原产规则，可能影响家电及零部件在欧投资、供应链与市场准入安排。\n\n信息来源：\n原始来源：欧盟理事会\nhttps://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf\n补充来源：欧洲议会立法观察站\nhttps://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+      "source_name": "欧盟理事会",
+      "source_url": "https://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2/en/pdf",
+      "source_published_date": "2026-12-16",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-iaa-equivalent-origin-2026",
+        "title": "欧盟工业加速法案“等同欧盟原产”规则",
+        "date": "2026-03-04",
+        "latest_progress": "理事会谈判授权讨论改至12月21日；欧洲议会委员会报告及启动机构间谈判决定已于全会宣布，法案仍待一读立场。",
+        "status": "delayed",
+        "countries": [
+          "欧盟"
+        ],
+        "entities": [
+          "欧盟理事会",
+          "欧洲议会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "理事会授权讨论延期/议会委员会谈判决定已宣布/等待议会一读立场",
+        "国家/地区": "欧盟",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/产业政策/本地含量"
+      }
+    },
+    {
+      "public_id": "gai-20261217-002",
+      "title": "欧洲议会环境委员会批准CBAM扩围协议文本，正式一读表决暂定2027年4月",
+      "excerpt": "欧洲议会环境委员会已批准CBAM下游商品扩围及反规避措施的一读机构间谈判协议文本；程序仍待议会正式一读表决，暂定2027年4月提交全会。",
+      "content_html": "欧洲议会立法观察站显示，环境、气候和食品安全委员会12月10日批准了CBAM（碳边境调节机制）下游商品扩围及反规避措施在一读机构间谈判中达成的文本，相关文本编号PE798.807，理事会确认函日期为12月9日。程序目前仍为等待欧洲议会一读立场，暂定2027年4月12日提交全会；委员会批准不等于修法已经正式通过或生效。此次程序节点推进的是12月1日理事会与议会达成的临时政治协议，协议拟自2028年起把417项钢铝密集型下游商品纳入范围。\n\n背景补充：扩围文本涉及多类下游制成品，最终适用税号与实施安排仍须以正式通过文本为准。\n\n信息来源：\n原始来源：欧洲议会立法观察站\nhttps://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29\n补充来源：欧盟理事会\nhttps://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "source_name": "欧洲议会立法观察站",
+      "source_url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0419%28COD%29",
+      "source_published_date": "2026-12-10",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-cbam-expansion-2026",
+        "title": "欧盟CBAM扩围与紧急刹车条款调整",
+        "date": "2026-09-15",
+        "latest_progress": "欧洲议会环境委员会批准一读机构间谈判协议文本，程序仍待议会一读立场，暂定2027年4月12日提交全会。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟"
+        ],
+        "entities": [
+          "欧洲议会",
+          "欧盟理事会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "协议文本获批/等待议会一读表决/法案尚未生效",
+        "国家/地区": "欧盟",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/CBAM/碳关税"
+      }
+    }
+  ]
+}
