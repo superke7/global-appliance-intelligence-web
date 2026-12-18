@@ -1,10 +1,6 @@
 name: Refresh public event registry
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "public-batches/**"
   workflow_dispatch:
 
 permissions:

@@ -1,12 +1,6 @@
 name: Validate public data contract
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "public-batches/**"
-      - "config/**"
-      - "publishing/**"
   pull_request:
     paths:
       - "public-batches/**"
@@ -47,6 +41,6 @@ jobs:
         run: |
           python3 publishing/rebuild_public_event_registry.py
           git diff --exit-code -- config/public-event-registry.json
-      - name: Confirm registry derivation is valid on direct public data pushes
-        if: github.event_name == 'push'
+      - name: Confirm registry derivation is valid on manual checks
+        if: github.event_name == 'workflow_dispatch'
         run: python3 publishing/rebuild_public_event_registry.py

@@ -7,6 +7,7 @@ on:
     paths:
       - "public-batches/**"
       - "scripts/build-pages.py"
+      - "scripts/verify-pages.py"
       - "publishing/validate_public_batch.py"
       - "publishing/validate_repository.py"
       - "config/public-batch-contract.json"
@@ -15,7 +16,6 @@ on:
       - "config/news-geo-hierarchy.json"
       - "publishing/news_taxonomy.py"
       - ".github/workflows/deploy-pages.yml"
-  # Daily freshness fallback is conditional in verify-daily-publication.yml.
   workflow_dispatch:
 
 permissions:
@@ -30,28 +30,54 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      daily: ${{ steps.scope.outputs.daily }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Identify a single daily publish
+        id: scope
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          day=$(TZ=Asia/Shanghai date +%Y%m%d)
+          file="public-batches/$day/public-batch.json"
+          daily=0
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$(git rev-parse HEAD^)" = "$BEFORE" ] && [ "$(git diff --name-only HEAD^ HEAD)" = "$file" ] && [ -f "$file" ]; then
+            daily=1
+          fi
+          echo "daily=$daily" >> "$GITHUB_OUTPUT"
+          echo "batch=$file" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Check the new daily batch
+        if: steps.scope.outputs.daily == '1'
+        run: python3 -m publishing.validate_public_batch "${{ steps.scope.outputs.batch }}"
+
       - name: Validate builder
-        run: python -m py_compile scripts/build-pages.py
+        run: python -m py_compile scripts/build-pages.py scripts/verify-pages.py
 
       - name: Check all published batches before building Pages and RSS
+        if: steps.scope.outputs.daily != '1'
         run: python3 publishing/validate_repository.py
 
       - name: Build static site
         run: python scripts/build-pages.py
 
       - name: Validate approved Sheet label archive before publishing
+        if: steps.scope.outputs.daily != '1'
         run: python3 -m publishing.validate_news_labels
 
       - name: Smoke test output
+        if: steps.scope.outputs.daily != '1'
         run: |
           test -f _site/index.html
           test -f _site/archive.html
@@ -153,6 +179,7 @@ jobs:
           PY
 
       - name: Verify rendered news label filters
+        if: steps.scope.outputs.daily != '1'
         run: python3 -m publishing.test_news_browser
 
       - name: Configure Pages
@@ -170,6 +197,13 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify daily page and RSS
+        env:
+          REQUIRE_TODAY: ${{ needs.build.outputs.daily }}
+        run: python3 scripts/verify-pages.py

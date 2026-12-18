@@ -25,6 +25,10 @@ STAGE_PATTERNS = [
 
 def stage_tag(raw: str) -> str | None:
     raw = str(raw or "").strip()
+    if raw in TAXONOMY["facets"]["stage"]:
+        return raw
+    if raw.startswith("官方表态"):
+        return "规划拟议"
     if raw in TAXONOMY["stage_overrides"]:
         return TAXONOMY["stage_overrides"][raw]
     # A definite first-stage action takes precedence over later negotiation notes.

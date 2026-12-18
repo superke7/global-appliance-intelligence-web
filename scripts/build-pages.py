@@ -565,9 +565,9 @@ def render_item(item: dict, date_key: str, index: int, prefix: str = "") -> str:
     excerpt = safe_text(item.get("excerpt"))
     source = safe_text(item.get("source_name"))
     sources = extract_original_sources(item)
-    published_date = fmt_public_date_cn(item.get("source_published_date") or fmt_day(date_key))
+    published_date = fmt_public_date_cn(item.get("source_published_date"))
     collected_date = fmt_public_date_cn(date_key)
-    meta_date = safe_text(f"{collected_date}（发布于{published_date}）")
+    meta_date = safe_text(f"{collected_date}（发布于{published_date}）" if published_date else f"{collected_date}（原文日期未注明）")
     slug = article_slug(item, date_key, index)
     detail_url = f"{prefix}articles/{slug}/index.html"
     event = item.get("event") if isinstance(item.get("event"), dict) else None
@@ -696,7 +696,7 @@ def build_daily(date_key, batch):
 def build_article_detail(date_key, index, item):
     title = safe_text(item.get("title"))
     source = safe_text(item.get("source_name"))
-    source_date = safe_text(item.get("source_published_date") or fmt_day(date_key))
+    source_date = safe_text(item.get("source_published_date") or "原文日期未注明")
     sources = extract_original_sources(item)
     content = sanitize_content_html(item.get("content_html"))
     if not content:
@@ -787,7 +787,7 @@ def build_rss(batches):
         link_raw = f"{SITE_URL}articles/{slug}/"
         link = xml_escape(link_raw)
         guid = xml_escape(str(item.get("public_id") or link_raw))
-        category = "行业资讯"
+        category = (item.get("news_labels") or {}).get("事件分类", "行业资讯")
         event = item.get("event")
         if isinstance(event, dict) and event.get("category"):
             category = str(event.get("category"))

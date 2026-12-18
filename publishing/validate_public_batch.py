@@ -156,7 +156,8 @@ def validate_item(item: Any, index: int, public_ids: set[str]) -> None:
     require_nonempty_string(item["content_html"], f"{path}.content_html")
     require_nonempty_string(item["source_name"], f"{path}.source_name")
     validate_https_url(item["source_url"], f"{path}.source_url")
-    validate_date(item["source_published_date"], f"{path}.source_published_date")
+    if item["source_published_date"] is not None or item.get("event_action") != "none":
+        validate_date(item["source_published_date"], f"{path}.source_published_date")
     action = item["event_action"]
     if action not in EVENT_ACTIONS:
         fail(f"{path}.event_action", "unsupported event action")
