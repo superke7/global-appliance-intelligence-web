@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261219-0715",
+  "generated_at_bjt": "2026-12-19T07:12:43+08:00",
+  "target_publish_at_bjt": "2026-12-19T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261219-001",
+      "title": "美国Madison Air完成收购德国风机电机企业ebm-papst",
+      "excerpt": "12月18日，Madison Air宣布完成对德国ebm-papst的收购，扩大北美、欧洲和亚洲业务布局，预计第三年实现1.6亿美元年度协同效益。ebm-pap",
+      "content_html": "12月18日，Madison Air宣布完成对德国ebm-papst的收购，扩大北美、欧洲和亚洲业务布局，预计第三年实现1.6亿美元年度协同效益。ebm-papst总部仍设在德国穆尔芬根。",
+      "source_name": "Madison Air",
+      "source_url": "https://investors.madisonair.com/2026-12-18-Madison-Air-and-ebm-papst-Begin-New-Chapter-Following-Acquisition",
+      "source_published_date": "2026-12-18",
+      "news_labels": {
+        "事件阶段": "已生效/投产",
+        "国家/地区": "美国/德国",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "中高",
+        "事件分类": "投资与合作"
+      },
+      "event_action": "none"
+    },
+    {
+      "public_id": "gai-20261219-002",
+      "title": "LG拟投资164亿韩元推进中国泰州家电工厂自动化",
+      "excerpt": "据12月17日韩媒报道，LG拟投资164亿韩元推进江苏泰州家电工厂自动化，三年自动化投入合计384亿韩元，同时计划减少184名员工。",
+      "content_html": "据12月17日韩媒报道，LG拟投资164亿韩元推进江苏泰州家电工厂自动化，三年自动化投入合计384亿韩元，同时计划减少184名员工。",
+      "source_name": "Bloter",
+      "source_url": "https://www.bloter.net/news/articleView.html?idxno=681643",
+      "source_published_date": "2026-12-17",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "中国",
+        "新闻标注": "今日新增",
+        "影响程度": "中高",
+        "事件分类": "制造与产能"
+      },
+      "event_action": "none"
+    },
+    {
+      "public_id": "gai-20261219-003",
+      "title": "德国比泽尔拟投资30亿卢比在印度建设首座压缩机工厂",
+      "excerpt": "12月17日报道，比泽尔与泰米尔纳德邦政府签署谅解备忘录，拟在Kanchipuram投资30亿卢比建设印度首座制造基地，覆盖制冷及商用空调压缩机等。",
+      "content_html": "12月17日报道，比泽尔与泰米尔纳德邦政府签署谅解备忘录，拟在Kanchipuram投资30亿卢比建设印度首座制造基地，覆盖制冷及商用空调压缩机等。",
+      "source_name": "Biginfo News",
+      "source_url": "https://www.biginfo.in/users/news/profile/bitzer-to-develop-a-manufacturing-facility-in-kanchipuram-with-an-investment-of-rs-300-crore",
+      "source_published_date": "2026-12-17",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "印度",
+        "新闻标注": "今日新增",
+        "影响程度": "中高",
+        "事件分类": "制造与产能"
+      },
+      "event_action": "none"
+    },
+    {
+      "public_id": "gai-20261219-004",
+      "title": "印度据报拟于2027年3月后停止空调和冰箱压缩机进口宽限",
+      "excerpt": "12月12日《经济时报》报道，印度政府可能不再延长2027年3月后的家用空调及冰箱压缩机进口许可宽限，企业正增加库存，商用空调压缩机可能获得例外。",
+      "content_html": "12月12日《经济时报》报道，印度政府可能不再延长2027年3月后的家用空调及冰箱压缩机进口许可宽限，企业正增加库存，商用空调压缩机可能获得例外。",
+      "source_name": "Economic Times",
+      "source_url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/import-relief-for-ac-and-fridge-parts-may-end-companies-told-to-prepare-supply-chains-for-post-march-2027-demand-say-senior-executives/articleshow/136666106.cms",
+      "source_published_date": "2026-12-12",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "印度",
+        "新闻标注": "今日新增",
+        "影响程度": "中高",
+        "事件分类": "监管与供应链"
+      },
+      "event_action": "none"
+    },
+    {
+      "public_id": "gai-20261219-005",
+      "title": "美印临时贸易协定谈判取得实质性结论",
+      "excerpt": "12月14日，美印领导人在G20期间发表联合声明，确认临时双边贸易协定谈判取得实质性结论，作为更广泛贸易协定的第一部分，尚未生效。",
+      "content_html": "12月14日，美印领导人在G20期间发表联合声明，确认临时双边贸易协定谈判取得实质性结论，作为更广泛贸易协定的第一部分，尚未生效。",
+      "source_name": "Thompson Hine",
+      "source_url": "https://www.thompsonhinesmartrade.com/2026/12/united-states-and-india-reach-substantial-conclusion-in-interim-bilateral-trade-agreement-negotiations/",
+      "source_published_date": "2026-12-18",
+      "news_labels": {
+        "事件阶段": "谈判磋商",
+        "国家/地区": "美国/印度",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      },
+      "event_action": "none"
+    },
+    {
+      "public_id": "gai-20261219-006",
+      "title": "欧盟在WTO贸易政策审议中对美国301及232调查表达关切",
+      "excerpt": "12月16日，欧盟在WTO美国贸易政策审议中对美国依据232及301开展的国家安全、强迫劳动和产能过剩调查表达关切，指出这些措施可能进一步提高多个行业税率。",
+      "content_html": "12月16日，欧盟在WTO美国贸易政策审议中对美国依据232及301开展的国家安全、强迫劳动和产能过剩调查表达关切，指出这些措施可能进一步提高多个行业税率。",
+      "source_name": "EEAS",
+      "source_url": "https://www.eeas.europa.eu/delegations/world-trade-organization-wto/eu-statement-trade-policy-review-united-states-16-december-2026_en",
+      "source_published_date": "2026-12-16",
+      "news_labels": {
+        "事件阶段": "推进中",
+        "国家/地区": "欧盟/美国",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      },
+      "event_action": "none"
+    }
+  ]
+}
