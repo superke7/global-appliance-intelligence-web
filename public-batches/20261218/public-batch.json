@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261218-0715",
+  "generated_at_bjt": "2026-12-18T16:26:05+08:00",
+  "target_publish_at_bjt": "2026-12-18T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261218-001",
+      "title": "欧洲议会全会表决确认工业加速器法案谈判决定",
+      "excerpt": "12月17日，欧洲议会全会根据议事规则第72条表决确认有关委员会启动《工业加速器法案》机构间谈判的决定。",
+      "content_html": "12月17日，欧洲议会全会根据议事规则第72条表决确认有关委员会启动《工业加速器法案》机构间谈判的决定。欧委会视听服务的当日会议记录确认表决通过。理事会同日发布修订议程勘误，谈判授权文件为17079/26及COR 1；尚未核实理事会已通过授权。此次议会表决不是法案最终通过或生效。\n\n信息来源：\n原始来源：欧洲委员会视听服务\nhttps://audiovisual.ec.europa.eu/en/media/video/I-299107\n补充来源：欧洲议会立法观察站\nhttps://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+      "source_name": "欧洲委员会视听服务",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299107",
+      "source_published_date": "2026-12-17",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-iaa-equivalent-origin-2026",
+        "date": "2026-03-04",
+        "title": "欧盟工业加速法案“等同欧盟原产”规则",
+        "latest_progress": "欧洲议会全会表决确认工业加速器法案谈判决定。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟"
+        ],
+        "entities": [
+          "欧洲议会",
+          "欧盟理事会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "议会全会确认谈判决定/待理事会授权",
+        "国家/地区": "欧盟",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/产业政策/本地含量"
+      }
+    },
+    {
+      "public_id": "gai-20261218-002",
+      "title": "商务部确认中美将推动关税休战进一步延期，具体期限未公布",
+      "excerpt": "12月17日，中国商务部新闻发言人表示，中美经贸团队将继续沟通，推动吉隆坡经贸磋商联合安排进一步延期。",
+      "content_html": "12月17日，中国商务部新闻发言人表示，中美经贸团队将继续沟通，推动吉隆坡经贸磋商联合安排进一步延期。此前联合安排已延至2027年1月10日。路透社同日报道确认双方将推进延期，但尚未公布新期限及具体执行安排。本次表态不等于新的延期措施已经实施。\n\n信息来源：\n原始来源：中国商务部\nhttps://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html\n补充来源：Reuters\nhttps://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
+      "source_name": "中国商务部",
+      "source_url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html",
+      "source_published_date": "2026-12-17",
+      "event_action": "update",
+      "event": {
+        "event_key": "us-china-board-of-trade-2026",
+        "date": "2026-06-02",
+        "title": "中美Board of Trade非敏感商品平衡贸易与关税调整机制",
+        "latest_progress": "商务部确认中美将推动关税休战进一步延期，具体期限未公布。",
+        "status": "in_progress",
+        "countries": [
+          "中国",
+          "美国"
+        ],
+        "entities": [
+          "中国商务部"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "官员表态/待后续落实",
+        "国家/地区": "中国/美国",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/关税/双边贸易"
+      }
+    },
+    {
+      "public_id": "gai-20261218-003",
+      "title": "印度与欧盟正式签署自由贸易协定，欧洲工商界呼吁尽快批准",
+      "excerpt": "12月16日，欧盟与印度在布鲁塞尔领导人会议上正式签署自由贸易协定。",
+      "content_html": "12月16日，欧盟与印度在布鲁塞尔领导人会议上正式签署自由贸易协定。欧洲工商联合会BusinessEurope同日欢迎签署并呼吁尽快批准、有效实施。欧委会贸易专题确认签署事实。协定涉及机械、电气设备等双边货物贸易；具体家电税号减让、原产地条件和临时适用日期仍须依据协定及后续通知，签署不等于优惠税率立即生效。\n\n信息来源：\n原始来源：BusinessEurope\nhttps://www.businesseurope.eu/publications/eu-india-free-trade-agreement-business-welcomes-signature-and-calls-for-swift-ratification/\n补充来源：欧盟委员会\nhttps://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india_en",
+      "source_name": "BusinessEurope",
+      "source_url": "https://www.businesseurope.eu/publications/eu-india-free-trade-agreement-business-welcomes-signature-and-calls-for-swift-ratification/",
+      "source_published_date": "2026-12-16",
+      "event_action": "update",
+      "event": {
+        "event_key": "india-eu-fta-2026",
+        "date": "2026-10-22",
+        "title": "印度—欧盟自由贸易协定",
+        "latest_progress": "印度与欧盟正式签署自由贸易协定，欧洲工商界呼吁尽快批准。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "印度"
+        ],
+        "entities": [
+          "欧盟",
+          "印度政府",
+          "BusinessEurope"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "正式签署/待批准和临时适用程序",
+        "国家/地区": "欧盟/印度",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/自由贸易协定"
+      }
+    },
+    {
+      "public_id": "gai-20261218-004",
+      "title": "欧委会提交欧澳自贸协定签署及缔结提案，进入签署审批阶段",
+      "excerpt": "12月17日，欧盟委员会向理事会提交欧澳自由贸易协定及葡萄酒协定签署、缔结提案。",
+      "content_html": "12月17日，欧盟委员会向理事会提交欧澳自由贸易协定及葡萄酒协定签署、缔结提案。欧委会称，协定实施后将取消欧盟对澳出口中超过99%的关税覆盖范围所对应的关税，每年预计减少约10亿欧元关税支出。下一步须经理事会批准签署、欧洲议会同意及相关缔结程序；澳大利亚同步履行国内批准程序。协定尚未生效，具体家电税号减让须查附件。\n\n信息来源：\n原始来源：欧盟委员会\nhttps://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
+      "source_name": "欧盟委员会",
+      "source_url": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
+      "source_published_date": "2026-12-17",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-australia-fta-2026",
+        "date": "2026-10-27",
+        "title": "欧盟—澳大利亚自由贸易协定",
+        "latest_progress": "欧委会提交欧澳自贸协定签署及缔结提案，进入签署审批阶段。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "澳大利亚"
+        ],
+        "entities": [
+          "欧盟委员会",
+          "澳大利亚政府"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "委员会提交签署及缔结提案/待批准",
+        "国家/地区": "欧盟/澳大利亚",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/自由贸易协定"
+      }
+    },
+    {
+      "public_id": "gai-20261218-005",
+      "title": "路透社：爱尔兰修订欧盟工业加速器法案提案，拟取消日韩汽车零部件等同欧洲制造资格",
+      "excerpt": "路透社12月16日（北京时间12月17日）报道，担任欧盟轮值主席国的爱尔兰向成员国提出新版工业加速器法案文本。",
+      "content_html": "路透社12月16日（北京时间12月17日）报道，担任欧盟轮值主席国的爱尔兰向成员国提出新版工业加速器法案文本。报道称，新文本拟允许英国及欧洲自由贸易联盟国家制造的电动汽车符合欧洲制造资格，但删除日本、韩国来源的汽车零部件资格。该变化针对报道所述汽车相关规则，不能据此认定所有日韩产品均被排除；修订文本仍属理事会谈判提案，尚未核实获批或成为最终法规。\n\n信息来源：\n原始来源：Reuters\nhttps://www.reuters.com/sustainability/climate-energy/eu-countries-vote-made-europe-proposal-dropping-japan-south-korea-2026-12-16/\n补充来源：欧盟理事会\nhttps://data.consilium.europa.eu/doc/document/ST-17193-2026-REV-2-COR-1/en/pdf",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/sustainability/climate-energy/eu-countries-vote-made-europe-proposal-dropping-japan-south-korea-2026-12-16/",
+      "source_published_date": "2026-12-17",
+      "event_action": "update",
+      "event": {
+        "event_key": "eu-iaa-equivalent-origin-2026",
+        "date": "2026-03-04",
+        "title": "欧盟工业加速法案“等同欧盟原产”规则",
+        "latest_progress": "欧洲议会全会表决确认工业加速器法案谈判决定。路透社：爱尔兰修订欧盟工业加速器法案提案，拟取消日韩汽车零部件等同欧洲制造资格，仍属提案。",
+        "status": "in_progress",
+        "countries": [
+          "欧盟",
+          "日本",
+          "韩国"
+        ],
+        "entities": [
+          "爱尔兰",
+          "欧盟理事会"
+        ],
+        "category": "贸易与政策"
+      },
+      "news_labels": {
+        "事件阶段": "规划拟议/轮值主席国修订提案/尚未获批",
+        "国家/地区": "欧盟/日本/韩国",
+        "新闻标注": "今日新增/既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策/产业政策/本地含量"
+      }
+    }
+  ]
+}
