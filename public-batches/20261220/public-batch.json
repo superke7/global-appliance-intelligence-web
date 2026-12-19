@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261220-0715",
+  "generated_at_bjt": "2026-12-20T07:15:08+08:00",
+  "target_publish_at_bjt": "2026-12-20T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261220-001",
+      "title": "欧盟IAA理事会12月18日再度未达成授权，法德意新提案令讨论推迟至21日",
+      "excerpt": "据Agence Europe报道，12月18日欧盟成员国未能就工业加速器法案谈判授权达成一致，法国、德国和意大利提出新方案，拟于12月21日Coreper会议继",
+      "content_html": "据Agence Europe报道，12月18日欧盟成员国未能就工业加速器法案谈判授权达成一致，法国、德国和意大利提出新方案，拟于12月21日Coreper会议继续讨论。",
+      "source_name": "Agence Europe",
+      "source_url": "https://agenceurope.eu/index.php/en/bulletin/article/128793/6",
+      "source_published_date": "2026-12-19",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "暂停延期",
+        "国家/地区": "欧洲",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261220-002",
+      "title": "印尼部长称已通过美印尼贸易协议修订取得18%附加关税上限",
+      "excerpt": "印尼经济统筹部长Airlangga Hartarto于12月18日表示，通过互惠贸易协议修订，印尼取得美国附加关税18%上限，并保留1819个税目零关税待遇；此",
+      "content_html": "印尼经济统筹部长Airlangga Hartarto于12月18日表示，通过互惠贸易协议修订，印尼取得美国附加关税18%上限，并保留1819个税目零关税待遇；此前面临强迫劳动及产能过剩301调查最高25%的附加关税威胁。",
+      "source_name": "ANTARA",
+      "source_url": "https://en.antaranews.com/news/450686/indonesia-secures-18-percent-cap-on-additional-us-tariffs-minister",
+      "source_published_date": "2026-12-19",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "已宣布待实施",
+        "国家/地区": "东南亚",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261220-003",
+      "title": "LG拟投资至少1.5亿美元在埃及新增冰箱生产线",
+      "excerpt": "据韩国媒体12月18日援引Arab Finance报道，LG埃及公司计划投资至少1.5亿美元建设新的冰箱生产线。",
+      "content_html": "据韩国媒体12月18日援引Arab Finance报道，LG埃及公司计划投资至少1.5亿美元建设新的冰箱生产线。",
+      "source_name": "韩国信用新闻",
+      "source_url": "https://www.creditnews.kr/news/articleView.html?idxno=33950",
+      "source_published_date": "2026-12-18",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "中东非",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "制造与产能"
+      }
+    },
+    {
+      "public_id": "gai-20261220-004",
+      "title": "印度商务部长称对美附加关税17%优势将维持",
+      "excerpt": "印度商务部长Piyush Goyal表示，美印临时贸易安排下美国对印度商品附加关税为17%，未来若调整将向下而非向上；更广泛双边贸易协议谈判拟在假期后恢复。",
+      "content_html": "印度商务部长Piyush Goyal表示，美印临时贸易安排下美国对印度商品附加关税为17%，未来若调整将向下而非向上；更广泛双边贸易协议谈判拟在假期后恢复。",
+      "source_name": "Financial Express",
+      "source_url": "https://www.financialexpress.com/policy/economy/indias-us-tariff-advantage-to-remain-intact-piyush-goyal/4414486/",
+      "source_published_date": "2026-12-18",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "谈判磋商",
+        "国家/地区": "南亚",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    }
+  ]
+}
