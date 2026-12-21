@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261222-0715",
+  "generated_at_bjt": "2026-12-22T07:11:06+08:00",
+  "target_publish_at_bjt": "2026-12-22T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261222-001",
+      "title": "海信泰国春武里冰箱洗衣机工厂正式投产，一期年产能270万台",
+      "excerpt": "12月21日，海信位于泰国春武里府Amata City工业园的新工厂正式投产，投资47亿泰铢，一期冰箱及洗衣机年产能270万台，二期计划将总产能扩大至900万台",
+      "content_html": "12月21日，海信位于泰国春武里府Amata City工业园的新工厂正式投产，投资47亿泰铢，一期冰箱及洗衣机年产能270万台，二期计划将总产能扩大至900万台以上。",
+      "source_name": "Khaosod English",
+      "source_url": "https://www.khaosodenglish.com/tech/2026/12/21/hisense-opens-4-7-billion-baht-appliance-factory-in-chonburi-eyes-global-exports/",
+      "source_published_date": "2026-12-21",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "已生效/投产",
+        "国家/地区": "泰国",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "制造与产能"
+      }
+    },
+    {
+      "public_id": "gai-20261222-002",
+      "title": "欧盟工业加速器法案12月21日仍未达成理事会授权，谈判延至2027年",
+      "excerpt": "12月21日，欧盟Coreper I未能就工业加速器法案达成一致，相关工作将交由2027年1月起担任轮值主席国的立陶宛继续推进。",
+      "content_html": "12月21日，欧盟Coreper I未能就工业加速器法案达成一致，相关工作将交由2027年1月起担任轮值主席国的立陶宛继续推进。",
+      "source_name": "Eunews",
+      "source_url": "https://www.eunews.it/en/2026/12/21/eu-27-fail-to-reach-deal-on-the-automotive-sector-and-made-in-europe-files-pass-to-lithuanian-presidency/",
+      "source_published_date": "2026-12-21",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "暂停延期",
+        "国家/地区": "欧盟",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261222-003",
+      "title": "欧盟拟审查全部自贸协定的非关税壁垒，并调查经越南、印尼转运规避关税",
+      "excerpt": "据金融时报报道，欧盟贸易委员表示拟审查全部自贸协定，越南为优先对象，并调查中国商品经越南、印尼等第三国转运规避关税的情况。",
+      "content_html": "据金融时报报道，欧盟贸易委员表示拟审查全部自贸协定，越南为优先对象，并调查中国商品经越南、印尼等第三国转运规避关税的情况。",
+      "source_name": "Financial Times",
+      "source_url": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0",
+      "source_published_date": "2026-12-21",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "欧盟",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    }
+  ]
+}
