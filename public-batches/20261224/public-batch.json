@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261224-0715",
+  "generated_at_bjt": "2026-12-24T07:07:46+08:00",
+  "target_publish_at_bjt": "2026-12-24T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261224-001",
+      "title": "LG波兰弗罗茨瓦夫新增家用热泵产线，拟于2027年1月投产",
+      "excerpt": "LG电子12月23日宣布，在波兰弗罗茨瓦夫工厂设置空气源热泵生产线，计划于次年1月全面运行。新产线将生产面向欧洲市场的Therma V R290 Monoblo",
+      "content_html": "LG电子12月23日宣布，在波兰弗罗茨瓦夫工厂设置空气源热泵生产线，计划于次年1月全面运行。新产线将生产面向欧洲市场的Therma V R290 Monobloc家用空气源热泵，为欧洲市场提供本地制造产品。\n\n背景补充：该型号已在欧洲销售，LG此次布局旨在完善欧洲研发、制造及服务网络。",
+      "source_name": "The Herald Business",
+      "source_url": "https://mbiz.heraldcorp.com/article/10977936",
+      "source_published_date": "2026-12-23",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "已宣布待实施",
+        "国家/地区": "波兰",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "制造与产能"
+      }
+    },
+    {
+      "public_id": "gai-20261224-002",
+      "title": "据报道三星退出印度微波炉业务，部分空调转由OEM生产",
+      "excerpt": "据Moneycontrol 12月21日报道，消息人士称三星已停止在印度推出新款微波炉，并正在清理库存，同时将部分空调型号交由合同制造商生产，以调整当地家电业务",
+      "content_html": "据Moneycontrol 12月21日报道，消息人士称三星已停止在印度推出新款微波炉，并正在清理库存，同时将部分空调型号交由合同制造商生产，以调整当地家电业务。报道指出，三星微波炉业务面临印度、中国及韩国品牌竞争，市场份额有所下降。",
+      "source_name": "Moneycontrol",
+      "source_url": "https://www.moneycontrol.com/news/companies/consumer-electronics/samsung-exits-microwave-business-in-india-shifts-part-of-ac-production-to-oems-14108329.html",
+      "source_published_date": "2026-12-21",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "推进中",
+        "国家/地区": "印度",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "制造与产能"
+      }
+    },
+    {
+      "public_id": "gai-20261224-003",
+      "title": "欧委会称2026年启动42项反倾销调查及4项保障措施调查",
+      "excerpt": "欧委会12月18日发布消息称，进口激增正推动欧洲产业对更快速贸易救济措施的需求。2026年欧委会启动42项新反倾销调查，其中24项涉及化工行业；同时启动4项保障",
+      "content_html": "欧委会12月18日发布消息称，进口激增正推动欧洲产业对更快速贸易救济措施的需求。2026年欧委会启动42项新反倾销调查，其中24项涉及化工行业；同时启动4项保障措施调查，其中2项涉及化工行业。欧委会称一年内启动4项保障措施调查属于前所未有的情况。",
+      "source_name": "欧盟委员会",
+      "source_url": "https://policy.trade.ec.europa.eu/news/eu-industry-under-growing-pressure-import-surges-2026-12-18_en",
+      "source_published_date": "2026-12-18",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "数据/结果发布",
+        "国家/地区": "欧盟",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    }
+  ]
+}
