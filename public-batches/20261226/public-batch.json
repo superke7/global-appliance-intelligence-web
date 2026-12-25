@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261226-0715",
+  "generated_at_bjt": "2026-12-26T07:15:32+08:00",
+  "target_publish_at_bjt": "2026-12-26T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261226-001",
+      "title": "中美同意将贸易休战延长至2027年7月10日",
+      "excerpt": "12月23日，美国财政部长贝森特和贸易代表格里尔表示，中美双方同意将原定于1月到期的贸易休战安排延长六个月，至2027年7月10日。根据德国之声12月24日报道",
+      "content_html": "12月23日，美国财政部长贝森特和贸易代表格里尔表示，中美双方同意将原定于1月到期的贸易休战安排延长六个月，至2027年7月10日。根据德国之声12月24日报道，延期安排维持现有关税水平并缓和贸易限制。美方表示，此举旨在避免经济受到不必要的扰动。",
+      "source_name": "德国之声",
+      "source_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366",
+      "source_published_date": "2026-12-24",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "已宣布待实施",
+        "国家/地区": "美国/中国",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    },
+    {
+      "public_id": "gai-20261226-002",
+      "title": "追觅获国际金融公司批准最高6000万美元贷款以拓展东南亚业务",
+      "excerpt": "12月24日，TechNode报道，世界银行集团旗下国际金融公司（IFC）已批准向中国家电企业追觅科技提供最高6000万美元贷款，用于支持其东南亚业务拓展。报道",
+      "content_html": "12月24日，TechNode报道，世界银行集团旗下国际金融公司（IFC）已批准向中国家电企业追觅科技提供最高6000万美元贷款，用于支持其东南亚业务拓展。报道同时提到，追觅获得京东的资金支持。贷款获批不等同于资金已经全部拨付。",
+      "source_name": "TechNode",
+      "source_url": "https://technode.com/2026/12/24/dreame-secures-approval-for-60-million-ifc-loan-to-expand-in-southeast-asia",
+      "source_published_date": "2026-12-24",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "推进中",
+        "国家/地区": "东南亚",
+        "新闻标注": "今日新增",
+        "影响程度": "中高",
+        "事件分类": "投资与合作"
+      }
+    },
+    {
+      "public_id": "gai-20261226-003",
+      "title": "欧盟驻印度大使称投资保护协定文本谈判已完成约80%",
+      "excerpt": "12月23日，《金融快报》报道，欧盟驻印度大使帕凯表示，印度与欧盟投资保护协定文本谈判已完成约80%或以上，仍有两至三个关键问题待解决，包括协定适用范围和执行机",
+      "content_html": "12月23日，《金融快报》报道，欧盟驻印度大使帕凯表示，印度与欧盟投资保护协定文本谈判已完成约80%或以上，仍有两至三个关键问题待解决，包括协定适用范围和执行机制，需要双方进一步投入政治资源。大使表示，希望投资保护协定与自由贸易协定实施相衔接，为投资及供应链合作提供保障。背景补充：印度与欧盟已于12月签署自由贸易协定，投资保护协定仍在谈判中。",
+      "source_name": "Financial Express",
+      "source_url": "https://www.financialexpress.com/policy/economy-india-eu-investment-pact-needs-political-push-eu-ambassador-4418013",
+      "source_published_date": "2026-12-23",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "谈判磋商",
+        "国家/地区": "印度/欧盟",
+        "新闻标注": "既有事件新增进展",
+        "影响程度": "中高",
+        "事件分类": "贸易与政策"
+      }
+    }
+  ]
+}
