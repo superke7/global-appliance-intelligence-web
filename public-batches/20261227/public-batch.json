@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261227-0715",
+  "generated_at_bjt": "2026-12-27T07:12:10+08:00",
+  "target_publish_at_bjt": "2026-12-27T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261227-001",
+      "title": "海尔孟加拉国拟于2027年投资20亿塔卡扩产，洗衣机年产能翻倍",
+      "excerpt": "12月26日，据孟加拉国《每日星报》报道，海尔孟加拉国计划2027年投资最多20亿塔卡，扩大当地家电制造规模并新增约300个就业岗位。当地工厂负责人表示，洗衣机",
+      "content_html": "12月26日，据孟加拉国《每日星报》报道，海尔孟加拉国计划2027年投资最多20亿塔卡，扩大当地家电制造规模并新增约300个就业岗位。当地工厂负责人表示，洗衣机年产能将由10万台增至20万台，同时扩大空调及55英寸以上电视生产，推出直冷冰箱并进入净水器市场。投资为计划金额，尚非已完成投资。\n\n背景补充：海尔在当地拥有Tongi及Gazipur工厂，此次扩产旨在满足孟加拉国市场需求。",
+      "source_name": "The Daily Star",
+      "source_url": "https://www.thedailystar.net/business/economy/news/haier-plans-tk-200cr-investment-300-new-jobs-2027-4370336",
+      "source_published_date": "2026-12-26",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "孟加拉国",
+        "新闻标注": "今日新增",
+        "影响程度": "中高",
+        "事件分类": "制造与产能"
+      }
+    },
+    {
+      "public_id": "gai-20261227-002",
+      "title": "印度PG Electroplast两座工厂启动冰箱及空调压缩机试产",
+      "excerpt": "12月26日，印度家电代工企业PG Electroplast公告，其位于安得拉邦Sri City的PG Technoplast工厂及马哈拉施特拉邦Supa的Ne",
+      "content_html": "12月26日，印度家电代工企业PG Electroplast公告，其位于安得拉邦Sri City的PG Technoplast工厂及马哈拉施特拉邦Supa的Next Generation Manufacturers工厂分别启动冰箱压缩机和空调压缩机试产。两处设施合计规划年产200万台压缩机及120万台冰箱。Sri City计划在5至6年内投资130.5亿卢比，Supa计划在2至3年内投资40亿卢比。目前为试产阶段，并非已达到设计产能。\n\n背景补充：公司表示项目符合印度制造倡议，旨在降低当地压缩机进口依赖。",
+      "source_name": "CNBC TV18",
+      "source_url": "https://www.cnbctv18.com/market/stocks/pg-electroplast-share-price-begins-trial-production-of-ac-refrigerator-compressors-at-two-plants-20060978.htm",
+      "source_published_date": "2026-12-26",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "推进中",
+        "国家/地区": "印度",
+        "新闻标注": "今日新增",
+        "影响程度": "中高",
+        "事件分类": "制造与产能"
+      }
+    }
+  ]
+}
