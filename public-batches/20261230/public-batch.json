@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261230-0715",
+  "generated_at_bjt": "2026-12-30T07:10:21+08:00",
+  "target_publish_at_bjt": "2026-12-30T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261230-001",
+      "title": "韩国与厄瓜多尔战略经济合作协定生效，家电进口关税进入减免阶段",
+      "content_html": "12月28日，韩国与厄瓜多尔战略经济合作协定（SECA）正式生效，厄瓜多尔政府随后确认并在基多举行纪念仪式。韩国贸易主管部门此前指出，厄瓜多尔对家电征收15%至20%的关税，协定生效后符合原产地规则的商品按各税目承诺享受减免。首轮降税于12月28日实施，第二轮于2027年1月1日实施，具体家电型号适用税率取决于税目及降税安排。\n\n背景补充：双方于2025年9月签署协定，韩国国会于2026年12月2日批准。韩国获得厄瓜多尔对92.8%税目逐步取消关税的承诺。",
+      "source_name": "厄瓜多尔生产与贸易主管部门",
+      "source_url": "https://www.produccion.gob.ec/el-gobierno-nacional-fortalece-la-apertura-comercial-del-ecuador-con-corea-del-sur-tras-la-entrada-en-vigor-del-acuerdo-seca/",
+      "source_published_date": "2026-12-28",
+      "excerpt": "12月28日，韩国与厄瓜多尔战略经济合作协定（SECA）正式生效，厄瓜多尔政府随后确认并在基多举行纪念仪式。韩国贸易主管部门此前指出，厄瓜多尔对家电征收15%至",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "已生效/投产",
+        "国家/地区": "韩国/厄瓜多尔",
+        "新闻标注": "今日新增",
+        "影响程度": "高",
+        "事件分类": "贸易与政策"
+      }
+    }
+  ]
+}
