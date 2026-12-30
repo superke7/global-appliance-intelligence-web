@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "20261231-0715",
+  "generated_at_bjt": "2026-12-31T07:16:10+08:00",
+  "target_publish_at_bjt": "2026-12-31T07:10:00+08:00",
+  "items": [
+    {
+      "public_id": "gai-20261231-001",
+      "title": "鲍斯股份江西鄱阳制冷压缩机及热泵基地进入产能爬坡阶段",
+      "content_html": "12月24日，据压缩机网报道，鲍斯股份向江西鲍斯产业链服务有限公司追加投资5亿元，在江西鄱阳建设制冷压缩机及热泵智能制造基地。项目规划年产制冷压缩机及热泵合计3万台，规划用地约240亩。主体土建已基本完成，陆续投入生产；据公司三季度报告，项目处于产能爬坡阶段。实际产量及供应市场未披露。",
+      "source_name": "压缩机网",
+      "source_url": "http://www.compressor.cn/news_en/enterprise/2026/1224/128777.html",
+      "source_published_date": "2026-12-24",
+      "excerpt": "12月24日，据压缩机网报道，鲍斯股份向江西鲍斯产业链服务有限公司追加投资5亿元，在江西鄱阳建设制冷压缩机及热泵智能制造基地。项目规划年产制冷压缩机及热泵合计3",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "推进中",
+        "国家/地区": "中国",
+        "新闻标注": "今日新增",
+        "影响程度": "中",
+        "事件分类": "制造与产能"
+      }
+    },
+    {
+      "public_id": "gai-20261231-002",
+      "title": "据报Arab Power与日本NCD拟在巴基斯坦费萨拉巴德建设家电组装厂",
+      "content_html": "12月28日，据Focus Pakistan报道，Arab Power负责人在费萨拉巴德工商会表示，拟与日本NCD合作，在当地约2英亩土地上建设电子及家电组装工厂。双方拟先开展3至4个月的市场评估和规划，初期重点为销售与分销，随后评估合资及新增投资。具体产品、投资额、年产能及开工时间尚未披露。",
+      "source_name": "Focus Pakistan",
+      "source_url": "https://www.focuspakistan.com/article/faisalabad-home-appliance-assembly-plant",
+      "source_published_date": "2026-12-28",
+      "excerpt": "12月28日，据Focus Pakistan报道，Arab Power负责人在费萨拉巴德工商会表示，拟与日本NCD合作，在当地约2英亩土地上建设电子及家电组装工",
+      "event_action": "none",
+      "news_labels": {
+        "事件阶段": "规划拟议",
+        "国家/地区": "巴基斯坦",
+        "新闻标注": "今日新增",
+        "影响程度": "中",
+        "事件分类": "投资与合作"
+      }
+    }
+  ]
+}
