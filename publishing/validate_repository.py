@@ -36,7 +36,9 @@ for path in paths:
         # After 2026-10-08 the strict formal batch contract is authoritative.
         # The older site used several legacy ID formats; those are already public.
         if day >= "20261008":
-            mod.validate_payload(obj)
+            batch = mod.publication_view(obj, day, archive=True)
+            if batch is not None:
+                mod.validate_payload(batch)
         else:
             legacy_count += 1
             mod.scan_forbidden_content(obj)

@@ -4,10 +4,14 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 import json
+import sys
 import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from publishing.validate_public_batch import publication_view
 
 BASE = "https://superke7.github.io/global-appliance-intelligence-web/"
 BJT = timezone(timedelta(hours=8))
@@ -59,7 +63,8 @@ if __name__ == "__main__":
     key = day.strftime("%Y%m%d")
     path = Path("public-batches") / key / "public-batch.json"
     if path.exists():
-        verify(day, json.loads(path.read_text(encoding="utf-8")), fetch(f"daily/{key}/"), fetch("rss.xml"))
+        batch = publication_view(json.loads(path.read_text(encoding="utf-8")), key)
+        verify(day, batch, fetch(f"daily/{key}/"), fetch("rss.xml"))
     elif os.getenv("REQUIRE_TODAY") == "1":
         raise SystemExit("Today's batch is missing")
     else:

@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
@@ -203,6 +204,60 @@ def validate_payload(payload: Any) -> None:
         validate_item(item, index, public_ids)
 
 
+def publication_view(payload: dict, day: str, *, archive: bool = False) -> dict | None:
+    """Use one selection for building, verification and audit. Never mutate the source."""
+    if not re.fullmatch(r"\d{8}", day) or day < "20270101":  # Already published archives retain their original contract.
+        return payload
+    if not isinstance(payload, dict) or payload.get("batch_id") != day + "-0715":
+        fail("payload", "wrong daily batch identity")
+    items = payload.get("items")
+    if not isinstance(items, list) or len(items) > MAX_ITEMS:
+        fail("payload.items", "invalid daily item list")
+    # Fail closed on confidentiality, schema, identity and event errors.
+    scan_forbidden_content(payload)
+    validate_payload(dict(payload, items=[]))
+    accepted = []
+    seen = set()
+    for index, item in enumerate(items):
+        path = f"payload.items[{index}]"
+        if not isinstance(item, dict):
+            print(f"::warning::{day} row {index + 1} excluded (not an object)")
+            continue
+        reject_unknown_fields(item, ITEM_FIELDS, path)
+        pid = item.get("public_id")
+        if (not isinstance(pid, str) or not PUBLIC_ID_RE.fullmatch(pid)
+                or not pid.startswith(f"gai-{day}-") or pid in seen):
+            fail(path, "invalid or duplicate daily article ID")
+        seen.add(pid)
+        if item.get("event_action") != "none" or "event" in item:
+            validate_item(item, index, set())
+        else:
+            core = dict(item)
+            labels = core.pop("news_labels", None)
+            try:
+                validate_item(core, index, set())
+            except ValidationError:
+                print(f"::warning::{pid} excluded (invalid required article data)")
+                continue
+            if "news_labels" in item:
+                try:
+                    if not isinstance(labels, dict):
+                        fail(path, "invalid label type")
+                    validate_item(item, index, set())
+                except ValidationError:
+                    print(f"::warning::{pid} optional labels omitted")
+                    item = core
+        accepted.append(item)
+    if items and not accepted:
+        if archive and day < datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d"):
+            print(f"::warning::{day} entirely rejected; excluded from archive")
+            return None
+        fail("payload.items", "all articles rejected; refusing a false empty edition")
+    result = dict(payload, items=accepted)
+    print(f"Daily selection {day}: {len(accepted)}/{len(items)}")
+    return result
+
+
 def main() -> int:
     if len(sys.argv) != 2:
         print("Usage: validate-public-payload.py <payload.json>", file=sys.stderr)
@@ -210,7 +265,7 @@ def main() -> int:
     path = Path(sys.argv[1])
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
-        validate_payload(payload)
+        validate_payload(publication_view(payload, path.parent.name))
     except (OSError, json.JSONDecodeError, ValidationError) as exc:
         print(f"Public payload validation failed: {exc}", file=sys.stderr)
         return 1

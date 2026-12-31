@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from publishing.news_taxonomy import TAXONOMY, normalize_labels, expand_geo_filter_tags
+from publishing.validate_public_batch import publication_view
 BATCH_ROOT = ROOT / "public-batches"
 LABEL_ARCHIVE = ROOT / "config/news-labels"
 OUT = ROOT / "_site"
@@ -80,7 +81,9 @@ def load_batches():
             continue
         date_key = path.parent.name
         if len(date_key) == 8 and date_key.isdigit():
-            batches.append((date_key, data))
+            batch = publication_view(data, date_key, archive=True)
+            if batch is not None:
+                batches.append((date_key, batch))
     return batches
 
 

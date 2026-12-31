@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 
 from publishing.news_taxonomy import normalize_labels
+from publishing.validate_public_batch import publication_view
 
 ROOT = Path(__file__).resolve().parents[1]
 LABEL_DIR = ROOT / "config/news-labels"
@@ -16,7 +17,9 @@ assert FILES and [p.name for p in FILES] == [f"part-{i:02d}.json" for i in range
 
 published = {}
 for path in (ROOT / "public-batches").glob("*/public-batch.json"):
-    batch = json.loads(path.read_text(encoding="utf-8"))
+    batch = publication_view(json.loads(path.read_text(encoding="utf-8")), path.parent.name, archive=True)
+    if batch is None:
+        continue
     for item in batch["items"]:
         pid = item["public_id"]
         published.setdefault(pid, []).append({"batch": path.parent.name, "source_url": item.get("source_url")})
